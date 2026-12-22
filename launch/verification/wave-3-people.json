@@ -1,0 +1,179 @@
+[
+ {
+  "id": "caregiving.dementia-caregiving",
+  "status": "fixed",
+  "reason": "Kind and careful, with crisis signposting already in five projects; delirium was not called an emergency, and restraint, locked doors, antipsychotics and the names and timing of a power of attorney were missing",
+  "changes": [
+   "'Sudden changes' renamed to 'need medical help now'; delirium named and treated as an emergency, with an emergency department if no doctor or health line answers at once (was: help the same day); 'Notes on difficult moments' now agrees",
+   "Safety look round the home: never lock someone in alone, never tie them to a chair or bed; small batteries added to the things locked away; carbon monoxide alarm added",
+   "Plan for getting lost: a bell or sensor on the door, not a lock that shuts them in; what to do about tracking when the person can no longer agree",
+   "Days when you feel unsafe: step back and give space; do not hold down, tie or lock in",
+   "Medicines: if an antipsychotic or calming medicine is offered or given, ask the doctor why, what the risks are and when it is reviewed",
+   "Learning about this type: with Lewy body dementia, have risky medicines put on the record",
+   "Legal papers: lasting, enduring, continuing or durable power of attorney named; only while the person still understands it; what happens if it is too late",
+   "Driving that is dangerous now: offer lifts, urgent advice from the doctor, ask the licensing authority how to report it",
+   "Care home: who has the right to choose if the person cannot decide; choking: call the emergency number"
+  ],
+  "sources": [
+   "https://www.nhs.uk/conditions/confusion/",
+   "https://www.alzheimers.org.uk/get-support/living-with-dementia/delirium",
+   "https://www.alzheimers.org.uk/about-dementia/stages-and-symptoms/dementia-symptoms/supporting-person-dementia-who-walks-about",
+   "https://alzheimer.ca/en/Home/Living-with-dementia/Day-to-day-living/Safety/Restraints",
+   "https://gesund.bund.de/en/freiheitsbeschraenkende-massnahmen-vermeiden",
+   "https://www.alzheimers.org.uk/about-dementia/stages-and-symptoms/dementia-symptoms/preventing-aggression",
+   "https://www.nice.org.uk/guidance/NG97/chapter/Recommendations",
+   "https://www.alz.org/getmedia/e4480fd3-e7fe-4bcb-81b3-30066c57de7f/alzheimers-dementia-wandering-behavior-ts.pdf",
+   "https://www.nhs.uk/conditions/dementia/living-with-dementia/staying-independent/",
+   "https://www.poison.org/articles/button-batteries",
+   "https://www.gov.uk/power-of-attorney",
+   "https://www.publicguardian-scotland.gov.uk/power-of-attorney/power-of-attorney/types-of-power-of-attorney",
+   "https://www.decisionsupportservice.ie/epa/introduction-enduring-powers-of-attorney/what-happens-when-i-make-one",
+   "https://www.nia.nih.gov/health/legal-and-financial-planning/managing-money-problems-people-dementia",
+   "https://www.qld.gov.au/law/legal-mediation-and-justice-of-the-peace/power-of-attorney-and-making-decisions-for-others/power-of-attorney"
+  ]
+ },
+ {
+  "id": "caregiving.ageing-parent-care-coordination",
+  "status": "fixed",
+  "reason": "Sound plan that keeps the parent in charge; sudden confusion was listed as a call to the doctor, and three smaller risks had no warning",
+  "changes": [
+   "Changes worth a call, and Visit notebook: sudden confusion and a blow to the head now go to the emergency number or emergency department",
+   "Home ready for the hard season: no generator, barbecue, camping stove or gas oven for heat indoors; carbon monoxide alarm",
+   "Legal papers: the names a power of attorney goes by, and a question about property in two countries",
+   "Trial month with a helper: what to do if the parent may have been hurt, threatened or robbed",
+   "Old hurts: some countries can ask adult children to help with the cost of care (was: you do not have to do this)"
+  ],
+  "sources": [
+   "https://www.nhs.uk/conditions/confusion/",
+   "https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html",
+   "https://social.desa.un.org/sites/default/files/inline-files/Filial%20Piety%20Laws%20in%20the%20Asia%20Pacific%20Region%20FINAL%201.pdf",
+   "https://alzheimers.org.uk/get-support/publications-and-factsheets/dementia-together/use-power-attorney-dementia-made-overseas",
+   "https://www.gov.uk/power-of-attorney",
+   "https://www.publicguardian-scotland.gov.uk/power-of-attorney/power-of-attorney/types-of-power-of-attorney",
+   "https://www.decisionsupportservice.ie/epa/introduction-enduring-powers-of-attorney/what-happens-when-i-make-one",
+   "https://www.nia.nih.gov/health/legal-and-financial-planning/managing-money-problems-people-dementia",
+   "https://www.qld.gov.au/law/legal-mediation-and-justice-of-the-peace/power-of-attorney-and-making-decisions-for-others/power-of-attorney"
+  ]
+ },
+ {
+  "id": "life-admin.will-writing",
+  "status": "fixed",
+  "reason": "Already sends every rule on witnesses, marriage, divorce, guardians and property abroad to the local official page; six lines still read as true everywhere",
+  "changes": [
+   "Debts: in some countries heirs can owe them unless they refuse or limit the inheritance in time (was: debts are normally paid before anyone inherits)",
+   "Matching wills: the survivor can change their will in many places, but a shared will can bind them in others",
+   "Leaving someone out, and unequal shares: some countries fix a share for children or a spouse",
+   "Executors: optional in some countries, where the heirs or a notary do the work",
+   "Signing day: some countries use a notary, some need no witnesses for a fully handwritten will; witnesses whose partners inherit ruled out",
+   "Money for a child: some countries have no trusts; letter of wishes: a signed handwritten letter can count as a will",
+   "Online accounts: bank PINs and bank passwords left out"
+  ],
+  "sources": [
+   "https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/de_en",
+   "https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/fr_en",
+   "https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/es_en",
+   "https://www.service-public.gouv.fr/particuliers/vosdroits/F1199?lang=en",
+   "https://www.service-public.gouv.fr/particuliers/vosdroits/F606?lang=en",
+   "https://www.gesetze-im-internet.de/bgb/__2271.html",
+   "https://www.citizensadvice.org.uk/family/death-and-wills/wills/",
+   "https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/54/2025/05/Modernising-Wills-Law-Summary.pdf",
+   "https://www.legislation.gov.uk/nisi/1994/1899/part/II/crossheading/effect-of-marriage-divorce-etc",
+   "https://www.legislation.gov.uk/asp/2016/7/section/1/enacted",
+   "https://www.hcch.net/en/instruments/conventions/full-text/?cid=59"
+  ]
+ },
+ {
+  "id": "life-admin.emergency-document-binder",
+  "status": "fixed",
+  "reason": "Already keeps PINs, passwords and full card numbers out; a few steps still put identity papers or the way to them where a visitor or a borrowed device could reach them",
+  "changes": [
+   "Digital copy test: only on a trusted device, never a shared or public computer, then delete and sign out (was: borrow another device)",
+   "Grab-and-go pouch: near the door but out of sight (was: hang it where you would pass it); in a house fire or with a smell of gas, get out and leave it",
+   "Account access: a sealed envelope can hold a phone passcode, never a bank PIN or bank password",
+   "Identity copies: phone photos moved to locked storage and deleted from the gallery; some papers may not be copied",
+   "Location sheet kept inside the closed binder, not on the fridge",
+   "Who can decide for you: names of a power of attorney, and that it can only be signed while you still understand it",
+   "Home page: what to do if you smell gas"
+  ],
+  "sources": [
+   "https://www.army.mil/article/28452/photocopying-military-cac-ids-a-violation-of-federal-law",
+   "https://www.london-fire.gov.uk/safety/the-home/escape-plan/escape-plan-houses-and-converted-flats/",
+   "https://www.nfpa.org/education-and-research/home-fire-safety/escape-planning",
+   "https://www.sgn.co.uk/smellgas",
+   "https://www.phmsa.dot.gov/safety-awareness/pipeline/pipeline-leak-recognition-and-what-do",
+   "https://www.gov.uk/power-of-attorney",
+   "https://www.publicguardian-scotland.gov.uk/power-of-attorney/power-of-attorney/types-of-power-of-attorney",
+   "https://www.decisionsupportservice.ie/epa/introduction-enduring-powers-of-attorney/what-happens-when-i-make-one",
+   "https://www.nia.nih.gov/health/legal-and-financial-planning/managing-money-problems-people-dementia",
+   "https://www.qld.gov.au/law/legal-mediation-and-justice-of-the-peace/power-of-attorney-and-making-decisions-for-others/power-of-attorney"
+  ]
+ },
+ {
+  "id": "life-admin.leaving-home-admin-setup",
+  "status": "fixed",
+  "reason": "Contracts, tenancy, tax and health cover are all sent to the local official page; warnings were missing for people leaving an unsafe home, people on visas and guarantors",
+  "changes": [
+   "Leaving quickly: passwords and location sharing changed once safe, because a sudden change can warn an abuser (was: change them straight away); help for under 18s",
+   "Voter registration: check you are allowed first if you are not a citizen; ask about anonymous registration if your address must stay private",
+   "Gig work: check that a visa allows self-employment; ask whether insurance covers paid deliveries",
+   "Support and discounts: check that a claim would not break the terms of a visa",
+   "Deposit and guarantor: in a shared home a guarantor can owe the other tenants' rent",
+   "Day one: carbon monoxide alarm; first month: crisis line; identity photos moved to locked storage"
+  ],
+  "sources": [
+   "https://womensaid.org.uk/information-support/the-survivors-handbook/i-want-to-leave-my-relationship-safely/",
+   "https://www.techsafety.org/resources-survivors/cell-phone-safety-plan",
+   "https://www.uscis.gov/policy-manual/volume-12-part-f-chapter-5",
+   "https://www.electoralcommission.org.uk/voting-and-elections/register-vote/register-vote-anonymously",
+   "https://www.gov.uk/student-visa",
+   "https://www.ukcisa.org.uk/news/navigating-work-and-study-with-a-student-visa/",
+   "https://www.gov.uk/government/publications/public-funds/public-funds-accessible",
+   "https://england.shelter.org.uk/housing_advice/private_renting/guarantors_for_private_renters",
+   "https://www.mib.org.uk/talk-about-insurance/"
+  ]
+ },
+ {
+  "id": "civic-life.citizenship-naturalisation-process",
+  "status": "fixed",
+  "reason": "Never suggests leaving anything out and already sends rules to the official page or a registered adviser; refugees were told to contact their old country, and the risks of applying with a record or voting early were missing",
+  "changes": [
+   "Two citizenships, certificates and police certificates: people who came for safety do not contact the country they fled until a refugee lawyer has advised them",
+   "Police certificates: dropped or wiped cases are included; advice before applying on any arrest, charge or conviction, because in some countries applying can put the right to stay at risk",
+   "First vote: do not register before you are a citizen unless the official page says you may",
+   "Earliest date: limits on one long trip as well as the total days away",
+   "Adviser choice: work without permission and arrests added to the warning signs",
+   "First year as a citizen: leave advice on another person's case to a registered adviser (was: guide somebody through the form)"
+  ],
+  "sources": [
+   "https://www.unhcr.org/us/publications/note-cessation-clauses",
+   "https://www.uscis.gov/sites/default/files/document/forms/n-400instr.pdf",
+   "https://www.uscis.gov/sites/default/files/document/guides/chapter4.pdf",
+   "https://www.ilrc.org/sites/default/files/2025-08/Risk-Assessment-for-Natz-Applicants.pdf",
+   "https://assets.publishing.service.gov.uk/media/6b182c6e011dafcc51166809/Guide_AN_-_December_2026.pdf",
+   "https://www.uscis.gov/citizenship/continuous-residence-and-physical-presence-requirements-for-naturalization",
+   "https://www.uscis.gov/policy-manual/volume-12-part-f-chapter-5",
+   "https://www.gov.uk/government/publications/iaa-adviser-registration-explained/iaa-adviser-registration-explained"
+  ]
+ },
+ {
+  "id": "languages-culture.settling-in-after-moving-abroad",
+  "status": "fixed",
+  "reason": "Warm and well signposted; one line let a child go two weeks without eating before seeing a doctor, and refugees and people on medicines needed a warning",
+  "changes": [
+   "Children: see a doctor straight away if a child stops eating or drinking (was: after more than a couple of weeks)",
+   "First trip back: refugees get legal advice first, because it can put their protection at risk",
+   "First cold season: never heat a room with a barbecue, camping stove or gas oven; carbon monoxide alarm",
+   "Medicines: some are controlled or banned in other countries, so check before carrying or posting them",
+   "Crisis line added to the monthly check-in and to the plan for people forced to leave",
+   "Registrations: keep old or travel health cover until the new cover has started"
+  ],
+  "sources": [
+   "https://www.nhs.uk/conditions/dehydration/",
+   "https://kidshealth.org/en/parents/dehydration.html",
+   "https://www.unhcr.org/us/publications/note-cessation-clauses",
+   "https://www.cdc.gov/natural-disasters/psa-toolkit/avoiding-carbon-monoxide-poisoning.html",
+   "https://wwwnc.cdc.gov/travel/page/travel-abroad-with-medicine",
+   "https://www.gov.uk/guidance/controlled-drugs-personal-licences"
+  ]
+ }
+]

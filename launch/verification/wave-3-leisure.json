@@ -1,0 +1,194 @@
+[
+  {
+    "id": "hobbies-play.board-game-nights",
+    "status": "fixed",
+    "reason": "Low risk, and meeting strangers, allergies and small parts were already covered; four hazards were missing and two companies were named as recommendations",
+    "changes": [
+      "'Snacks that keep the cards clean': leave out a food that could make a guest seriously ill, and no whole nuts, popcorn or hard sweets for children under five",
+      "'First board games with a young child': magnets and button batteries out of reach, and hospital at once if one is swallowed",
+      "'Shelf storage that makes choosing easy': check for hidden pipes and cables before drilling",
+      "'All-day game marathon with proper meals': nobody drives tired or after drinking",
+      "'Games sorted by head count' and 'Online game night with friends far away': BoardGameGeek and Board Game Arena replaced by neutral wording"
+    ],
+    "sources": [
+      "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/food-and-drinks-to-avoid/",
+      "https://www.gov.uk/government/news/hidden-danger-in-your-home-button-batteries-and-powerful-magnets",
+      "https://www.alderhey.nhs.uk/what-to-do-if-your-child-swallows-a-button-battery/"
+    ]
+  },
+  {
+    "id": "hobbies-play.chess-rating-improvement",
+    "status": "fixed",
+    "reason": "Rules, draws, endings and fair play advice are right, and children, stopping rules and strangers are handled; players who use a phone or device for their health were not told it is banned without permission. Lichess left in: a free volunteer project, not a company",
+    "changes": [
+      "'Weekend tournament without running out of energy': get the arbiter's agreement before the event for any phone or device used for your health"
+    ],
+    "sources": [
+      "https://rcc.fide.com/?p=872",
+      "https://handbook.fide.com/chapter/E012017"
+    ]
+  },
+  {
+    "id": "hobbies-play.knitting-and-crochet-projects",
+    "status": "fixed",
+    "reason": "Safe sleep, cords, toy parts, hand strain and selling rules were right; nothing on pets that swallow yarn, needles left out, acrylic near heat or breathing in dye powder",
+    "changes": [
+      "'Borrowed hook or needles and a leftover ball': use a bag that closes, keep needles from small children, and a cat or dog that swallows yarn needs a vet at once (note and task)",
+      "'Yarn weights, fibres and labels': acrylic can melt, so never use it for pot holders",
+      "'Soft toy with safe details': no long cords, as well as no buttons or beads",
+      "'Dyeing plain yarn at home': dust mask while measuring powder, and pots go back to cooking only if everything used is made for food"
+    ],
+    "sources": [
+      "https://www.msdvetmanual.com/veterinary/digestive-system/diseases-of-the-stomach-and-intestines-in-small-animals/gastrointestinal-obstruction-in-small-animals",
+      "https://hse.gov.uk/textiles/dyes-dyeing.htm",
+      "https://www.marymaxim.com/blogs/yarn/can-you-use-acrylic-yarn-for-potholders"
+    ]
+  },
+  {
+    "id": "hobbies-play.video-game-backlog",
+    "status": "fixed",
+    "reason": "Spending, paid random items, compulsive play, crisis help, strangers and age ratings were handled well; the seizure note did not say what to do, and three named organisations were recommendations",
+    "changes": [
+      "'Seat, screen and break check': seizures can happen to people who have never had one, children and teenagers most often; stop at once and get medical help for twitching, jerking, confusion or changes in sight",
+      "'Playing with pain, tiredness or a disability': SpecialEffect and AbleGamers replaced by neutral wording",
+      "'Every unplayed game on one list': HowLongToBeat replaced by neutral wording"
+    ],
+    "sources": [
+      "https://support.xbox.com/help/family-online-safety/online-safety/photosensitive-seizure-warning",
+      "https://playstation.com/en-ca/legal/health-warning"
+    ]
+  },
+  {
+    "id": "later-life.first-year-of-retirement",
+    "status": "fixed",
+    "reason": "No investment advice, and pensions, tax, benefits, scams, loneliness and low mood all go to the right people with crisis help; chest pain, health cover deadlines and minding babies needed to be firmer",
+    "changes": [
+      "'Ten minutes outside or moving each day': says when chest pain means calling the emergency number",
+      "'Cover that stopped when the job did': joining public health cover late can cost more for years; in the US, staying on the old employer's plan does not give longer to join Medicare",
+      "'When family asks you to mind the children': babies on their back in a clear cot, and your own medicines locked away",
+      "'A cap on jobs around the home': no ladders when alone, dizzy or unsteady; check old paint and boards for lead and asbestos before sanding or drilling",
+      "'The lump sum left alone for now': check how much deposit protection covers at one bank"
+    ],
+    "sources": [
+      "https://www.nhs.uk/symptoms/chest-pain",
+      "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties",
+      "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare",
+      "https://lullabytrust.org.uk/safer-sleep-advice/information-for-other-carers",
+      "https://www.safekids.org/sites/default/files/2013-medication-safety-report.pdf",
+      "https://betterhealth.vic.gov.au/health/healthyliving/ladder-safety",
+      "https://www.epa.gov/lead/lead-safe-renovations-diyers",
+      "https://hse.gov.uk/asbestos/introduction/why-and-where.htm",
+      "https://www.bankofengland.co.uk/explainers/what-is-the-financial-services-compensation-scheme"
+    ]
+  },
+  {
+    "id": "later-life.genealogy-research",
+    "status": "fixed",
+    "reason": "Privacy of living relatives, adoption, difficult finds, strangers and enslaved ancestors are handled with care and the record facts are right; DNA tests were not mentioned at all, though many readers will take one. FamilySearch left in: free, not a company, and the plan says a church runs it",
+    "changes": [
+      "'House rules for living relatives' details': a DNA test gives away things about relatives too, so talk to close family first",
+      "'Adopted, fostered or donor conceived': a home DNA test can show relatives nobody expected, so talk it through before buying one"
+    ],
+    "sources": [
+      "https://www.hfea.gov.uk/donation/finding-out-about-your-donor/commercially-available-home-dna-testing-and-matching-websites-and-their-implications-for-donor-conceived-people"
+    ]
+  },
+  {
+    "id": "arts-music.dance-classes-technique",
+    "status": "fixed",
+    "reason": "Health check first, pregnancy, return after birth, warm-up, floors, pointe work, body image, teenagers and safeguarding are all right; the warning signs mixed emergencies with injuries",
+    "changes": [
+      "'Health and injury check before you start': emergency number for chest pain that does not go away, collapse or severe breathlessness; a doctor for fainting or a joint that swells or gives way",
+      "'Dance for a wedding or family party': no lifts unless a teacher has trained you both"
+    ],
+    "sources": [
+      "https://www.nhs.uk/symptoms/chest-pain"
+    ]
+  },
+  {
+    "id": "digital-life.family-photo-library-organisation",
+    "status": "fixed",
+    "reason": "Consent, children's pictures, separated parents, blackmail, face data and backups are handled well; charging long-dead phones and a hard time after a birth needed more",
+    "changes": [
+      "'Old phones in the drawer': never charge, press or bin a swollen battery, and charge old phones on a hard surface only while awake and nearby",
+      "'New baby, thousands of pictures': emergency number for thoughts of harming yourself or the baby"
+    ],
+    "sources": [
+      "https://www.cfa.vic.gov.au/plan-prepare/fires-in-the-home/charging-and-battery-safety",
+      "https://london-fire.gov.uk/safety/the-home/electrical-items/batteries-and-chargers"
+    ]
+  },
+  {
+    "id": "lifelong-learning.university-application-process",
+    "status": "fixed",
+    "reason": "Dates, fees, visas and loans always go back to official pages, and AI rules, paid agents, deposits and licensed careers are handled well; fake universities, binding early rounds and distress over results were missing",
+    "changes": [
+      "'Longlist built from official course pages': new note, check with the education ministry or an official register that each place can really award the degree",
+      "'Final shortlist with a spread of chances': new note, some early rounds, such as early decision in the US, commit you to go if you get in",
+      "'Results day with a plan in your pocket': new note, crisis line or emergency number for anyone thinking of harming themselves",
+      "'Rejections and waiting lists handled within a week': new note, who to talk to if it weighs on you"
+    ],
+    "sources": [
+      "https://www.gov.uk/check-a-university-is-officially-recognised/recognised-bodies",
+      "https://www.prospects.ac.uk/prospects-press-office/85-bogus-uk-universities-shut-down",
+      "https://admissions.dartmouth.edu/node/666",
+      "https://www.bu.edu/admissions/files/2024/10/ED-Agreement-25-26.pdf"
+    ]
+  },
+  {
+    "id": "lifelong-learning.university-study-skills",
+    "status": "fixed",
+    "reason": "Makes no research or memory claims that need a source, and low mood, disability support, visas and lab safety are covered; the exam and failed-module projects had no word on distress, borrowed medicine or losing sleep",
+    "changes": [
+      "'Last three weeks before exams': new note on sleep, never taking someone else's prescription medicine to study, and who to call in distress",
+      "'Resit plan for a failed module': new note, crisis line or emergency number for thoughts of harming yourself",
+      "'First six weeks as a new student': ask the doctor which vaccines students need, above all against meningitis"
+    ],
+    "sources": [
+      "https://www.colorado.edu/health/study-drugs",
+      "https://www.nhs.uk/vaccinations/menacwy-vaccine",
+      "https://www.gov.uk/government/news/students-told-to-get-up-to-date-with-vaccinations-ahead-of-freshers-week"
+    ]
+  },
+  {
+    "id": "digital-life.screen-time-reduction",
+    "status": "fixed",
+    "reason": "Medical devices, emergency alerts, people on call, driving, children, low mood, gambling and crisis help are all covered; the simpler phone project did not warn that some basic phones can no longer make calls",
+    "changes": [
+      "'Deciding whether a simpler phone would suit you': check with the provider that a basic or second-hand phone can still make calls, emergency calls above all, because older networks are closing"
+    ],
+    "sources": [
+      "https://www.acma.gov.au/ensuring-mobiles-can-reach-000-after-3g-shutdown",
+      "https://www.fcc.gov/sites/default/files/plan_ahead_for_3g_shutoff_consumer_guide.pdf"
+    ]
+  },
+  {
+    "id": "craft-mastery.garment-sewing-tailoring",
+    "status": "fixed",
+    "reason": "Machine, iron, old plugs, children's nightwear, implants and magnets, and hand strain are right; sewing over pins and cords at the waist or hem of children's clothes were missing",
+    "changes": [
+      "'First hour with a sewing machine': take each pin out before the needle reaches it, because a needle that hits a pin can snap and fly at your eyes",
+      "'Children's clothes made safely and with room to grow': no cords at the neck, and none that trail at the waist or hem"
+    ],
+    "sources": [
+      "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/03.html",
+      "https://www.auckland.ac.nz/assets/health-safety-wellbeing/health-safety-topics/machinery-plant/swi-sewing-machine-v2.pdf",
+      "https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Drawstrings-in-Childrens-Upper-Outerwear"
+    ]
+  },
+  {
+    "id": "craft-mastery.hand-tool-woodworking",
+    "status": "fixed",
+    "reason": "Clamping, hands behind the edge, oily rags, painted and treated wood, pallet stamps, wall fixings and testing a stool are all right; wood dust was called an irritant only, and restoring old tools said nothing about sanding old paint",
+    "changes": [
+      "'Choosing wood for the job': wood dust can cause asthma, and hardwood dust is linked to a rare cancer of the nose, so wear a mask to sand",
+      "'Second-hand plane or saw brought back to work': do not sand or scrape old paint, and never mix rust removers or cleaners",
+      "'Safety habits settled before the first cut': the mask must fit well, and ear plugs added for long spells with a mallet"
+    ],
+    "sources": [
+      "https://www.hse.gov.uk/woodworking/wooddust.htm",
+      "https://www.epa.gov/lead/lead-safe-renovations-diyers",
+      "https://www.cpsc.gov/s3fs-public/pdfs/foia_oilyrag.pdf"
+    ]
+  }
+]
