@@ -1748,6 +1748,247 @@
       "contentHash": "sha256:1d728ba503d0aaf41f335aef861ac66ca7b332f1ec346e782cc48736f518e2d5"
     },
     {
+      "id": "arts-music.dance-classes-technique",
+      "name": "Dance Classes and Technique",
+      "description": "Learn a dance style and keep at it: a first class without the nerves, short practice at home, technique that looks after your body, and a first social night or student show.",
+      "category": "personal",
+      "tags": [
+        "arts-music",
+        "dance-classes-technique",
+        "everyone",
+        "dance",
+        "ballet",
+        "salsa",
+        "hip-hop",
+        "contemporary-dance",
+        "beginners",
+        "performance"
+      ],
+      "skills": [
+        "Creativity",
+        "Fitness",
+        "Connection"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/arts-music/dance-classes-technique.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Arts & Music"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 200
+      },
+      "contentHash": "sha256:a904b2927aadd7c82859ddabffec2610218a2346eb52a28c3cbc26edd1862ec8"
+    },
+    {
+      "id": "arts-music.guitar-learning-practice",
+      "name": "Guitar Learning and Practice",
+      "description": "From a borrowed guitar and one chord to songs you can play for anyone: clean chord changes, steady strumming, the notes on the neck, a practice habit that survives busy weeks, and solo playing later on.",
+      "category": "personal",
+      "tags": [
+        "arts-music",
+        "guitar-learning-practice",
+        "everyone",
+        "creative",
+        "guitar",
+        "acoustic-guitar",
+        "electric-guitar",
+        "chords",
+        "songs",
+        "practice"
+      ],
+      "skills": [
+        "Creativity",
+        "Discipline",
+        "Learning"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/arts-music/guitar-learning-practice.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Arts & Music"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 200
+      },
+      "contentHash": "sha256:f871c09fa68b584ee547b4feb94976a5804ea16e60dba9356674ab4a768d79d6"
+    },
+    {
+      "id": "arts-music.observational-drawing-practice",
+      "name": "Observational Drawing Practice",
+      "description": "A drawing habit that starts with any pen and ten minutes: looking hard, measuring, light and dark, perspective, life drawing and anatomy, with a way to see your own progress.",
+      "category": "personal",
+      "tags": [
+        "arts-music",
+        "observational-drawing-practice",
+        "everyone",
+        "creative",
+        "drawing",
+        "sketching",
+        "life-drawing",
+        "perspective",
+        "anatomy"
+      ],
+      "skills": [
+        "Creativity",
+        "Focus",
+        "Discipline"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/arts-music/observational-drawing-practice.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Arts & Music"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 200
+      },
+      "contentHash": "sha256:c083f855668fc59a828da6b2ad441112a9c80510586792e7775a98be8964ff52"
+    },
+    {
+      "id": "arts-music.photography-skill-building",
+      "name": "Photography Skill Building",
+      "description": "Better photographs with the camera or phone you have: light, exposure, composition and simple editing, small weekly assignments, honest critique and a safe home for every picture.",
+      "category": "personal",
+      "tags": [
+        "arts-music",
+        "photography-skill-building",
+        "everyone",
+        "creative",
+        "photography",
+        "camera",
+        "phone-photography",
+        "composition",
+        "editing"
+      ],
+      "skills": [
+        "Creativity",
+        "Technology",
+        "Learning"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/arts-music/photography-skill-building.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Arts & Music"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 200
+      },
+      "contentHash": "sha256:76b363caf05df2cf8b98ea7849f7558bfca9f52884f827575a37edcab2c431a0"
+    },
+    {
+      "id": "arts-music.piano-learning-practice",
+      "name": "Piano Learning and Practice",
+      "description": "A route from a first tune on a borrowed keyboard to confident playing: short regular practice, scales and reading, pieces you love, recordings, playing for other people, and a graded exam if you want one.",
+      "category": "personal",
+      "tags": [
+        "arts-music",
+        "piano-learning-practice",
+        "everyone",
+        "creative",
+        "piano",
+        "keyboard",
+        "practice",
+        "scales",
+        "sight-reading"
+      ],
+      "skills": [
+        "Creativity",
+        "Discipline",
+        "Learning"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/arts-music/piano-learning-practice.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Arts & Music"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 203
+      },
+      "contentHash": "sha256:0e6a21b318eae7b56c35dfa7b3d0cef46c6c2839c76b2b9c282923c935f4d466"
+    },
+    {
+      "id": "arts-music.singing-voice-training",
+      "name": "Singing and Voice Training",
+      "description": "A kind route into singing for anyone, including people told they cannot: easy breath, a voice that stays healthy, songs in the right key, steady practice, and singing for other people when you are ready.",
+      "category": "personal",
+      "tags": [
+        "arts-music",
+        "singing-voice-training",
+        "everyone",
+        "creative",
+        "singing",
+        "voice",
+        "breathing",
+        "vocal-health",
+        "repertoire",
+        "performance"
+      ],
+      "skills": [
+        "Creativity",
+        "Discipline",
+        "Communication"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/arts-music/singing-voice-training.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Arts & Music"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 204
+      },
+      "contentHash": "sha256:eebbc16abc003a1493cda1b5f5ad8744cf548e38923f0a659bd385c078097df8"
+    },
+    {
+      "id": "business-operations.standard-operating-procedures",
+      "name": "Standard Operating Procedures",
+      "description": "Write down how your recurring jobs are done, test the steps on someone new, keep them in one place and keep them true, so work goes well whoever does it.",
+      "category": "business",
+      "tags": [
+        "business-operations",
+        "standard-operating-procedures",
+        "small-business",
+        "team",
+        "manager",
+        "checklists",
+        "how-to-guides",
+        "work-instructions",
+        "team-plan"
+      ],
+      "skills": [
+        "Organisation",
+        "Leadership",
+        "Communication"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/business-operations/standard-operating-procedures.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Business Operations"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 203
+      },
+      "contentHash": "sha256:febea99f91829791d18cd3055a57ea2814f03777eb1d59ea1f3d663083dd5559"
+    },
+    {
       "id": "career-growth.annual-career-direction-review",
       "name": "Annual Career Direction Review",
       "description": "A protected yearly review of how work is really going, scored against last year's intentions, ending in a written stay, grow, shift or leave decision and three changes checked every quarter.",
@@ -3375,6 +3616,76 @@
         "totalTasks": 200
       },
       "contentHash": "sha256:3f913e67d17ab42a2f3dc79020fa0946862fb6376dbcadf8a5c32813597e10ec"
+    },
+    {
+      "id": "caregiving.ageing-parent-care-coordination",
+      "name": "Ageing Parent Care Coordination",
+      "description": "Check-in calls, shopping, appointments, home help and family updates for an ageing mother or father, organised so your parent stays in charge and nobody carries it all.",
+      "category": "personal",
+      "tags": [
+        "caregiving",
+        "ageing-parent-care-coordination",
+        "carer",
+        "everyone",
+        "ageing-parents",
+        "elderly-care",
+        "check-in-calls",
+        "home-help",
+        "shopping",
+        "family-updates"
+      ],
+      "skills": [
+        "Family",
+        "Organisation",
+        "Resilience"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/caregiving/ageing-parent-care-coordination.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Caregiving"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 202
+      },
+      "contentHash": "sha256:cf76cf6ab0a4ae20fe26fc6050f9881707c1699a15eb73d6a7260042ea1ae9e7"
+    },
+    {
+      "id": "caregiving.dementia-caregiving",
+      "name": "Dementia Caregiving",
+      "description": "Calmer days, a safer home, kinder ways to talk and a plan for each stage, for anyone looking after a person with dementia, with your own rest built in.",
+      "category": "personal",
+      "tags": [
+        "caregiving",
+        "dementia-caregiving",
+        "carer",
+        "dementia",
+        "alzheimers",
+        "memory-loss",
+        "communication",
+        "daily-routine",
+        "home-safety",
+        "carer-rest"
+      ],
+      "skills": [
+        "Family",
+        "Resilience",
+        "Self-Care"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/caregiving/dementia-caregiving.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Caregiving"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 203
+      },
+      "contentHash": "sha256:b128aae43407b4f03094773852843312fbd402beb020109c6bd5f32cb85bc2c4"
     },
     {
       "id": "caribbean-diaspora.buying-property-back-home",
@@ -6701,6 +7012,212 @@
       "contentHash": "sha256:680e15a25f7e92e1c196968947fe1d29871d38a14240022cc919f4ed63991252"
     },
     {
+      "id": "civic-life.citizenship-naturalisation-process",
+      "name": "Citizenship and Naturalisation Process",
+      "description": "From resident to citizen in clear steps: the right route and date, travel and home records, language and knowledge tests, fees, the form, the wait, the ceremony and your first vote.",
+      "category": "personal",
+      "tags": [
+        "civic-life",
+        "citizenship-naturalisation-process",
+        "everyone",
+        "naturalisation",
+        "citizenship-test",
+        "immigration",
+        "residence-records",
+        "language-test",
+        "dual-nationality",
+        "ceremony"
+      ],
+      "skills": [
+        "Organisation",
+        "Learning",
+        "Community"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/civic-life/citizenship-naturalisation-process.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Civic Life"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 200
+      },
+      "contentHash": "sha256:2d24a090a0b734a23fa7cc344bee6669bf42a84dd4b129382b9a89d8d74dc145"
+    },
+    {
+      "id": "communications-pr.press-release-writing",
+      "name": "Press Release Writing",
+      "description": "Write press releases a journalist can use: a clear angle, checked facts, real quotes and a quick sign-off, with a simple routine for sending, correcting and learning from each one.",
+      "category": "business",
+      "tags": [
+        "communications-pr",
+        "press-release-writing",
+        "team",
+        "small-business",
+        "founder",
+        "press-release",
+        "media",
+        "publicity",
+        "news-writing"
+      ],
+      "skills": [
+        "Communication",
+        "Creativity",
+        "Entrepreneurship"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/communications-pr/press-release-writing.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Communications & PR"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 199
+      },
+      "contentHash": "sha256:f604627ccf67dae1f63fae6dd186117cb577e607c8fb015d450be73f5087969d"
+    },
+    {
+      "id": "community-volunteering.weekly-volunteering-commitment",
+      "name": "Weekly Volunteering Commitment",
+      "description": "Find a volunteer role that fits your real week, and keep it: choosing a cause, checking the organisation, applications and background checks, the first shift, staying well and a yearly review.",
+      "category": "personal",
+      "tags": [
+        "community-volunteering",
+        "weekly-volunteering-commitment",
+        "everyone",
+        "volunteering",
+        "community",
+        "background-checks",
+        "choosing-a-cause",
+        "weekly-shift"
+      ],
+      "skills": [
+        "Community",
+        "Connection",
+        "Organisation"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/community-volunteering/weekly-volunteering-commitment.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Community & Volunteering"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 200
+      },
+      "contentHash": "sha256:bf0f5384c3f20a511a58ef9537013254dcd1c5ad47d8fc4579768a0ac85fb1b4"
+    },
+    {
+      "id": "craft-mastery.garment-sewing-tailoring",
+      "name": "Garment Sewing & Tailoring",
+      "description": "Make and alter clothes you will really wear: first hand stitches and hems, a machine used safely, patterns that fit your own body, everyday garments and, later, hand-tailored trousers and jackets.",
+      "category": "personal",
+      "tags": [
+        "craft-mastery",
+        "garment-sewing-tailoring",
+        "creative",
+        "sewing",
+        "dressmaking",
+        "tailoring",
+        "alterations",
+        "patterns",
+        "clothes",
+        "beginners"
+      ],
+      "skills": [
+        "Creativity",
+        "Practical Skills",
+        "Learning"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/craft-mastery/garment-sewing-tailoring.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Craft & Mastery"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 200
+      },
+      "contentHash": "sha256:b9efb6c213dc38c6eb68e8b934a332df26ef0e66a0024afc6ac80cac67f079c0"
+    },
+    {
+      "id": "craft-mastery.hand-tool-woodworking",
+      "name": "Hand Tool Woodworking",
+      "description": "Make things from wood with planes, saws and chisels and no machines: a safe place to work, a few good second-hand tools, keen edges, square cuts and traditional joints you can trust.",
+      "category": "personal",
+      "tags": [
+        "craft-mastery",
+        "hand-tool-woodworking",
+        "creative",
+        "woodworking",
+        "hand-tools",
+        "joinery",
+        "sharpening",
+        "dovetails",
+        "beginners",
+        "small-spaces"
+      ],
+      "skills": [
+        "Practical Skills",
+        "Creativity",
+        "Learning"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/craft-mastery/hand-tool-woodworking.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Craft & Mastery"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 199
+      },
+      "contentHash": "sha256:9c89bc6099587bf1b8415f81f4c0ddb9714bd04c8b88430d1badbd198c994c1d"
+    },
+    {
+      "id": "customer-success.help-centre-knowledge-base",
+      "name": "Help Centre Knowledge Base",
+      "description": "Help articles customers can find and follow: start with the questions you answer most, write in plain steps, keep pages true and learn from what people search for.",
+      "category": "business",
+      "tags": [
+        "customer-success",
+        "help-centre-knowledge-base",
+        "small-business",
+        "team",
+        "knowledge-worker",
+        "help-articles",
+        "faq",
+        "support-content",
+        "team-plan"
+      ],
+      "skills": [
+        "Communication",
+        "Technology",
+        "Organisation"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/customer-success/help-centre-knowledge-base.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Customer Success & Support"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 202
+      },
+      "contentHash": "sha256:f150cf7448293a794cfbb890f877b248f41400d10bfc805543f32ef08326f3c5"
+    },
+    {
       "id": "data-analytics.algorithmic-bias-review",
       "name": "Algorithmic Bias Review",
       "description": "An inventory of your models and automated decisions, agreed fairness metrics, disparity testing, documented limitations, release gates and the mitigations and audits that fix unfair outcomes.",
@@ -8379,6 +8896,209 @@
       "contentHash": "sha256:ff4362d9ca08790ab3f94deb689b5c906a9c281a9587f3b5703b3e3f53557976"
     },
     {
+      "id": "design-ux.usability-testing",
+      "name": "Usability Testing",
+      "description": "Watch real people try your website, app, form or leaflet, see where they get stuck, and turn it into fixes: quick first tests, a steady monthly habit, honest findings and retests.",
+      "category": "business",
+      "tags": [
+        "design-ux",
+        "usability-testing",
+        "creative",
+        "team",
+        "researcher",
+        "user-testing",
+        "ux-research",
+        "moderated-testing",
+        "remote-testing"
+      ],
+      "skills": [
+        "Analysis",
+        "Communication",
+        "Expertise"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/design-ux/usability-testing.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Design & UX"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 201
+      },
+      "contentHash": "sha256:0e82a33aff8500d1955193c0cfa6aa6abe67b25af43d4987e54a78ae65a40990"
+    },
+    {
+      "id": "digital-life.family-photo-library-organisation",
+      "name": "Family Photo Library Organisation",
+      "description": "Bring every family photo into one safe library, clear the copies and the clutter, name the people and make albums and books that somebody opens.",
+      "category": "personal",
+      "tags": [
+        "digital-life",
+        "family-photo-library-organisation",
+        "everyone",
+        "parent",
+        "photos",
+        "photo-albums",
+        "duplicates",
+        "photo-backup",
+        "phone-storage",
+        "photo-books"
+      ],
+      "skills": [
+        "Organisation",
+        "Technology",
+        "Family"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/digital-life/family-photo-library-organisation.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Digital Life & Personal Tech"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 202
+      },
+      "contentHash": "sha256:ae40613048cc19476b5e1824fa9a591da6746320c846d6ec77ccc298305b6ab1"
+    },
+    {
+      "id": "digital-life.screen-time-reduction",
+      "name": "Screen Time Reduction",
+      "description": "Less time lost to phones and computers without giving them up: an honest baseline, fewer alerts, app limits, phone-free meals and bedrooms, and better things to do with the hours you get back.",
+      "category": "personal",
+      "tags": [
+        "digital-life",
+        "screen-time-reduction",
+        "everyone",
+        "student",
+        "parent",
+        "phone",
+        "digital-wellbeing",
+        "notifications",
+        "habits",
+        "focus"
+      ],
+      "skills": [
+        "Focus",
+        "Self-Care",
+        "Discipline"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/digital-life/screen-time-reduction.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Digital Life & Personal Tech"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 197
+      },
+      "contentHash": "sha256:7d3654db957537c92723c2b569f8ef476864b2b9af5845aaad92fc6b0c4c098b"
+    },
+    {
+      "id": "ecommerce-retail.etsy-shop-management",
+      "name": "Etsy Shop Management",
+      "description": "Open and run a small Etsy shop for things you make, find or supply: prices that pay for your time, listings buyers can find, parcels that arrive safely, and calm answers to messages and reviews.",
+      "category": "business",
+      "tags": [
+        "ecommerce-retail",
+        "etsy-shop-management",
+        "small-business",
+        "creative",
+        "handmade",
+        "crafts",
+        "vintage",
+        "side-income"
+      ],
+      "skills": [
+        "Entrepreneurship",
+        "Creativity",
+        "Organisation"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/ecommerce-retail/etsy-shop-management.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "E-commerce & Retail"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 200
+      },
+      "contentHash": "sha256:5d30cc27c13e7e903d0c7c398a8e54e663bc795d7d33cdddd4c49a2acdf0f901"
+    },
+    {
+      "id": "ecommerce-retail.online-store-build-theme",
+      "name": "Online Store Build & Theme",
+      "description": "Plan, build and open an online store you can run yourself: the right platform and theme, a menu people understand, pages that answer questions, a tested checkout and light upkeep.",
+      "category": "business",
+      "tags": [
+        "ecommerce-retail",
+        "online-store-build-theme",
+        "small-business",
+        "founder",
+        "creative",
+        "online-shop",
+        "website-design",
+        "store-launch"
+      ],
+      "skills": [
+        "Entrepreneurship",
+        "Technology",
+        "Creativity"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/ecommerce-retail/online-store-build-theme.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "E-commerce & Retail"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 202
+      },
+      "contentHash": "sha256:81dad6a421d886515123bc12c4d854e01cf2dc2a9a189375815c1b555d879850"
+    },
+    {
+      "id": "education-teaching.weekly-lesson-planning",
+      "name": "Weekly Lesson Planning",
+      "description": "A calm weekly routine for planning lessons: one clear aim, a check for understanding, materials ready in time, and plans you can find and use again.",
+      "category": "business",
+      "tags": [
+        "education-teaching",
+        "weekly-lesson-planning",
+        "educator",
+        "teachers",
+        "lesson-plans",
+        "learning-objectives",
+        "classroom",
+        "planning-routine"
+      ],
+      "skills": [
+        "Expertise",
+        "Organisation",
+        "Communication"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/education-teaching/weekly-lesson-planning.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Education & Teaching"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 205
+      },
+      "contentHash": "sha256:49b351d9924c26409ef82cacd03a88456065a9abe244d8e489cb7179ac40c15b"
+    },
+    {
       "id": "engineering-practice.aerospace-engineering-practice",
       "name": "Aerospace Engineering Practice",
       "description": "Your approvals and certification basis mapped, a controlled configuration baseline, and the directive, reliability, change board and compliance routines that keep aerospace design and maintenance evidence approvable.",
@@ -9981,6 +10701,171 @@
         "totalTasks": 200
       },
       "contentHash": "sha256:bf6b5a219a9b93c4478a75854de29539ebec4b461f2d9b6e1b80e605fab7541e"
+    },
+    {
+      "id": "environment-sustainability.zero-waste-household",
+      "name": "Zero Waste Household",
+      "description": "A practical way to put out less rubbish, starting with a look in your own bin, then refusing, reusing, refilling and buying in bulk where it suits your budget.",
+      "category": "personal",
+      "tags": [
+        "environment-sustainability",
+        "zero-waste-household",
+        "everyone",
+        "refills",
+        "reusables",
+        "bulk-buying",
+        "bin-audit",
+        "low-waste"
+      ],
+      "skills": [
+        "Practical Skills",
+        "Discipline",
+        "Community"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/environment-sustainability/zero-waste-household.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Environment & Sustainability"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 195
+      },
+      "contentHash": "sha256:f50aea82200a2699b81ee10b6e94f273b631cb6013085245004e56efe556391e"
+    },
+    {
+      "id": "faith-meaning.core-values-clarification",
+      "name": "Core Values Clarification",
+      "description": "Find the handful of values you live by, rank them, put them in plain words and use them: for saying yes or no, for big decisions, and for a check of your commitments every year.",
+      "category": "personal",
+      "tags": [
+        "faith-meaning",
+        "core-values-clarification",
+        "everyone",
+        "values",
+        "decision-making",
+        "self-reflection",
+        "saying-no",
+        "yearly-review"
+      ],
+      "skills": [
+        "Mindfulness",
+        "Focus",
+        "Resilience"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/faith-meaning/core-values-clarification.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Faith & Meaning"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 202
+      },
+      "contentHash": "sha256:59c6da2315c924966569d03ca009b3a2391cd458786043b93a1caed5d7e422a0"
+    },
+    {
+      "id": "faith-meaning.daily-prayer-practice",
+      "name": "Daily Prayer Practice",
+      "description": "A daily prayer life that starts with one minute and grows at your pace: set times, forms of prayer, prayer lists, help from your own teacher, and a plan for dry seasons.",
+      "category": "personal",
+      "tags": [
+        "faith-meaning",
+        "daily-prayer-practice",
+        "everyone",
+        "prayer",
+        "prayer-times",
+        "prayer-list",
+        "spiritual-habits",
+        "dry-seasons"
+      ],
+      "skills": [
+        "Mindfulness",
+        "Discipline",
+        "Resilience"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/faith-meaning/daily-prayer-practice.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Faith & Meaning"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 200
+      },
+      "contentHash": "sha256:5f609e0630babca53b6965e3e6d1d94582ee358260ba2887478cd663aaeb3ee8"
+    },
+    {
+      "id": "faith-meaning.quran-recitation-memorisation",
+      "name": "Quran Recitation and Memorisation",
+      "description": "Learn to recite with tajweed and to memorise with a teacher: the rules one at a time, a daily plan for new, recent and old pages, and goals that run from al-Fatihah to a full hifz.",
+      "category": "personal",
+      "tags": [
+        "faith-meaning",
+        "quran-recitation-memorisation",
+        "everyone",
+        "student",
+        "quran",
+        "tajweed",
+        "hifz",
+        "revision-plan"
+      ],
+      "skills": [
+        "Discipline",
+        "Mindfulness",
+        "Learning"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/faith-meaning/quran-recitation-memorisation.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Faith & Meaning"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 200
+      },
+      "contentHash": "sha256:ac9cadaa1b9480e8c2c76255af59a9d0ca64ff7bae70607e7018241482e8e42f"
+    },
+    {
+      "id": "faith-meaning.scripture-reading-plan",
+      "name": "Scripture Reading Plan",
+      "description": "Read a sacred text right through: a free copy, a translation that suits you, a daily portion that fits your week, short notes, help with hard passages, and a kind way back when you fall behind.",
+      "category": "personal",
+      "tags": [
+        "faith-meaning",
+        "scripture-reading-plan",
+        "everyone",
+        "reading-plan",
+        "sacred-texts",
+        "bible",
+        "quran",
+        "reading-notes"
+      ],
+      "skills": [
+        "Mindfulness",
+        "Learning",
+        "Discipline"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/faith-meaning/scripture-reading-plan.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Faith & Meaning"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 200
+      },
+      "contentHash": "sha256:754b44c1ab152e43c5b112f1ae96a57ee1edfa232111641391a790293088722c"
     },
     {
       "id": "family-office.adviser-and-manager-oversight",
@@ -21194,6 +22079,39 @@
       "contentHash": "sha256:82483d090cea3450ee2d2ebb5d442adca11d08e5a47b7e763f2fbb162ad5f9a5"
     },
     {
+      "id": "freelance-agency.freelance-day-rate-setting",
+      "name": "Freelance Day Rate Setting",
+      "description": "Work out a floor, target and stretch rate from your own costs and working days, check it against the market, say it calmly, and raise it on a plan as your work grows.",
+      "category": "business",
+      "tags": [
+        "freelance-agency",
+        "freelance-day-rate-setting",
+        "freelancer",
+        "creative",
+        "pricing",
+        "hourly-rate",
+        "raising-rates",
+        "negotiation"
+      ],
+      "skills": [
+        "Entrepreneurship",
+        "Money Management",
+        "Communication"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/freelance-agency/freelance-day-rate-setting.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Freelancing & Agency Work"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 202
+      },
+      "contentHash": "sha256:dc8e8158aaaa98df953a3f56a1b9193c2bd5daf34331d080df8fc5b28299138b"
+    },
+    {
       "id": "fundraising-investors.acquisition-financing",
       "name": "Acquisition Financing",
       "description": "Money to buy a business, raised in order: sources and uses, debt sized on cash flow you can defend, equity and seller financing, competing lender terms, a clean completion day and covenants kept afterwards.",
@@ -22754,6 +23672,276 @@
       "contentHash": "sha256:a1c3dacf2cae6514fad32c8240d4018870285bc34b620eced85a20af39d48202"
     },
     {
+      "id": "hobbies-play.board-game-nights",
+      "name": "Board Game Nights",
+      "description": "Regular game nights people look forward to: easy invitations, the right game for the group, rules taught in minutes and a small shelf that gets played.",
+      "category": "personal",
+      "tags": [
+        "hobbies-play",
+        "board-game-nights",
+        "everyone",
+        "parent",
+        "board-games",
+        "game-night",
+        "hosting",
+        "family-games",
+        "friends",
+        "game-collection"
+      ],
+      "skills": [
+        "Connection",
+        "Community",
+        "Organisation"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/hobbies-play/board-game-nights.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Hobbies & Play"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 197
+      },
+      "contentHash": "sha256:4acf280df8dbf3036c5865bd2842d5d811e281f7363d6ce532249633cc76f6bc"
+    },
+    {
+      "id": "hobbies-play.chess-rating-improvement",
+      "name": "Chess Rating Improvement",
+      "description": "A steady way to get better at chess: short daily puzzles, slow games you review, endings and openings you understand, and tournaments that track your rating.",
+      "category": "personal",
+      "tags": [
+        "hobbies-play",
+        "chess-rating-improvement",
+        "everyone",
+        "student",
+        "chess",
+        "tactics",
+        "openings",
+        "endgames",
+        "tournaments",
+        "strategy-games"
+      ],
+      "skills": [
+        "Analysis",
+        "Focus",
+        "Discipline"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/hobbies-play/chess-rating-improvement.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Hobbies & Play"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 200
+      },
+      "contentHash": "sha256:299abbe62ed118e01596794c015c467dd7981aac5ed05feb711f55b6ef575e2f"
+    },
+    {
+      "id": "hobbies-play.knitting-and-crochet-projects",
+      "name": "Knitting and Crochet Projects",
+      "description": "Knitting and crochet from a borrowed hook to finished hats, blankets and jumpers: first stitches, reading patterns, gifts that get used and a yarn stash under control.",
+      "category": "personal",
+      "tags": [
+        "hobbies-play",
+        "knitting-and-crochet-projects",
+        "everyone",
+        "creative",
+        "knitting",
+        "crochet",
+        "yarn",
+        "handmade-gifts",
+        "textile-crafts",
+        "mending"
+      ],
+      "skills": [
+        "Creativity",
+        "Practical Skills",
+        "Mindfulness"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/hobbies-play/knitting-and-crochet-projects.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Hobbies & Play"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 200
+      },
+      "contentHash": "sha256:16978feea021a69ee856d3e9ac6b8a5d9668cd6e3a7695727779b70938dc48f9"
+    },
+    {
+      "id": "hobbies-play.video-game-backlog",
+      "name": "Video Game Backlog",
+      "description": "Enjoy the games you already own: one clear list, a queue of three, permission to quit, spending that stays small, and play that leaves room for sleep and people.",
+      "category": "personal",
+      "tags": [
+        "hobbies-play",
+        "video-game-backlog",
+        "everyone",
+        "video-games",
+        "gaming",
+        "backlog",
+        "digital-wellbeing",
+        "family-gaming",
+        "game-spending",
+        "hobby-time"
+      ],
+      "skills": [
+        "Self-Care",
+        "Focus",
+        "Organisation"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/hobbies-play/video-game-backlog.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Hobbies & Play"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 201
+      },
+      "contentHash": "sha256:c7b1d8dae5a47ac9c5c7ea0114bf29d96b3c6be65db34a956fcfd0f57791b39d"
+    },
+    {
+      "id": "home-household.diy-home-repairs",
+      "name": "DIY Home Repairs",
+      "description": "A safe way into small home repairs, from finding the water shut-off and tightening loose handles to taps, tiles, plaster and knowing when to call a professional.",
+      "category": "personal",
+      "tags": [
+        "home-household",
+        "diy-home-repairs",
+        "homeowner",
+        "renter",
+        "diy",
+        "home-repairs",
+        "tools",
+        "plumbing-basics"
+      ],
+      "skills": [
+        "Practical Skills",
+        "Learning",
+        "Money Management"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/home-household/diy-home-repairs.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Home & Household"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 196
+      },
+      "contentHash": "sha256:66a6aa63bc9bc6b1b37bf2ce9a6dad622d293cea53667b9e0670e6a416fc84b8"
+    },
+    {
+      "id": "home-household.household-cleaning-schedule",
+      "name": "Household Cleaning Schedule",
+      "description": "A cleaning rhythm that fits real life, with short daily jobs, a set day for each room, one rotating extra job a week and a fair share for everyone at home.",
+      "category": "personal",
+      "tags": [
+        "home-household",
+        "household-cleaning-schedule",
+        "everyone",
+        "cleaning-routine",
+        "chores",
+        "shared-home",
+        "habits"
+      ],
+      "skills": [
+        "Organisation",
+        "Discipline",
+        "Family"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/home-household/household-cleaning-schedule.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Home & Household"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 185
+      },
+      "contentHash": "sha256:fdb63773e6a2e9c4c07c55ac07dd4d42cb799fc76c4f9b150fb6ac6a6b17bb30"
+    },
+    {
+      "id": "home-household.moving-house-logistics",
+      "name": "Moving House Logistics",
+      "description": "A calm path through a house move, from the first list and free boxes to quotes, address changes, moving day, the first night and unpacking the last box.",
+      "category": "personal",
+      "tags": [
+        "home-household",
+        "moving-house-logistics",
+        "everyone",
+        "moving-day",
+        "packing",
+        "change-of-address",
+        "removals",
+        "new-home"
+      ],
+      "skills": [
+        "Organisation",
+        "Money Management",
+        "Practical Skills"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/home-household/moving-house-logistics.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Home & Household"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 198
+      },
+      "contentHash": "sha256:da472889dec0a7a8675e32a1f9ff766cc6d286b5b2f700982e26aec3185971a2"
+    },
+    {
+      "id": "home-household.whole-home-decluttering",
+      "name": "Whole-Home Decluttering",
+      "description": "A room-by-room way to clear your home in short sessions, with simple keep, sell, donate and recycle rules and small habits that stop the clutter coming back.",
+      "category": "personal",
+      "tags": [
+        "home-household",
+        "whole-home-decluttering",
+        "everyone",
+        "clutter",
+        "donating",
+        "selling-online",
+        "small-spaces"
+      ],
+      "skills": [
+        "Organisation",
+        "Practical Skills",
+        "Discipline"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/home-household/whole-home-decluttering.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Home & Household"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 190
+      },
+      "contentHash": "sha256:fcaded7daeb04d2fc8a24d4104ef47adee2c7d37d6b95669b095c22020cb3561"
+    },
+    {
       "id": "investment-banking.activism-and-takeover-defence",
       "name": "Activism and Takeover Defence",
       "description": "Defence advisory from the banker's seat: vulnerability analysis, stock watch, governance and rules inventories, shareholder engagement, the engage, settle or fight call, proxy contests and responses to unsolicited bids.",
@@ -24267,6 +25455,41 @@
       "contentHash": "sha256:a231174433b460148612d9620d5dd36982c3da43d8a3c696fead5507ca1ec449"
     },
     {
+      "id": "it-security.security-awareness-training",
+      "name": "Security Awareness Training",
+      "description": "Teach a team to spot tricks and speak up early: five plain habits, one place to report, a call-back rule for payments, short monthly lessons and no blame for honest mistakes.",
+      "category": "business",
+      "tags": [
+        "it-security",
+        "security-awareness-training",
+        "enterprise",
+        "small-business",
+        "nonprofit",
+        "cyber-security",
+        "phishing",
+        "staff-training",
+        "fraud-prevention",
+        "team-plan"
+      ],
+      "skills": [
+        "Technology",
+        "Leadership",
+        "Communication"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/it-security/security-awareness-training.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "IT & Security"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 201
+      },
+      "contentHash": "sha256:f5453decb9ca158ecd5316f4eac12d0c3febc098504c2e18e5bd443dd25d88d6"
+    },
+    {
       "id": "it-security.single-sign-on-identity",
       "name": "Single Sign-On & Identity",
       "description": "One identity provider for every staff login: a clean directory, apps connected through SAML or OIDC, automated provisioning, and the routines that keep accounts consistent and sign-in working.",
@@ -24299,6 +25522,421 @@
         "totalTasks": 200
       },
       "contentHash": "sha256:37a17a1b8025942aceac26b42d62e3606328c0fb523a0f84f43af694a51f0d77"
+    },
+    {
+      "id": "languages-culture.french-language-learning",
+      "name": "French Language Learning",
+      "description": "French you can use, for travel, work or pleasure: polite first words, silent letters made simple, steady weekly practice, the grammar people stumble on, and everyday conversation that grows in confidence.",
+      "category": "personal",
+      "tags": [
+        "languages-culture",
+        "french-language-learning",
+        "everyone",
+        "student",
+        "french",
+        "francais",
+        "conversation",
+        "pronunciation",
+        "grammar",
+        "travel"
+      ],
+      "skills": [
+        "Learning",
+        "Communication",
+        "Discipline"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/languages-culture/french-language-learning.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Languages & Culture"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 207
+      },
+      "contentHash": "sha256:affb2e53256c303532c859f518e3a6447c9a985a4896a2f867aecc7b64a43459"
+    },
+    {
+      "id": "languages-culture.settling-in-after-moving-abroad",
+      "name": "Settling In After Moving Abroad",
+      "description": "Make a new country feel like home: the first week, culture shock, local ways and everyday language, friends from here as well as from home, and honest check-ins through your first year.",
+      "category": "personal",
+      "tags": [
+        "languages-culture",
+        "settling-in-after-moving-abroad",
+        "everyone",
+        "knowledge-worker",
+        "moving-abroad",
+        "culture-shock",
+        "friendship",
+        "homesickness",
+        "expat",
+        "newcomer"
+      ],
+      "skills": [
+        "Resilience",
+        "Connection",
+        "Practical Skills"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/languages-culture/settling-in-after-moving-abroad.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Languages & Culture"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 200
+      },
+      "contentHash": "sha256:4943ffc7b254ef643573587d1b9eb85257d03c5051bc9ad23fbb4248e1630aa7"
+    },
+    {
+      "id": "languages-culture.spanish-language-learning",
+      "name": "Spanish Language Learning",
+      "description": "Spanish from words you already know to real conversation: a small daily habit, the grammar that matters, songs, series and news in Spanish, regular speaking, and honest checks on how far you have come.",
+      "category": "personal",
+      "tags": [
+        "languages-culture",
+        "spanish-language-learning",
+        "everyone",
+        "student",
+        "spanish",
+        "espanol",
+        "conversation",
+        "grammar",
+        "listening",
+        "speaking"
+      ],
+      "skills": [
+        "Learning",
+        "Communication",
+        "Discipline"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/languages-culture/spanish-language-learning.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Languages & Culture"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 205
+      },
+      "contentHash": "sha256:e17e9392d2e5f10777704764936e5fa4949a7d0144bfe87bc2acee0dd8709874"
+    },
+    {
+      "id": "later-life.first-year-of-retirement",
+      "name": "First Year of Retirement",
+      "description": "A gentle plan for the twelve months after you stop work: the first weeks, money and papers, a week that suits you, help for the slump and a look ahead to year two.",
+      "category": "personal",
+      "tags": [
+        "later-life",
+        "first-year-of-retirement",
+        "retiree",
+        "retirement",
+        "first-year",
+        "weekly-rhythm",
+        "retirement-budget",
+        "low-mood",
+        "new-routines",
+        "life-after-work"
+      ],
+      "skills": [
+        "Self-Care",
+        "Connection",
+        "Money Management"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/later-life/first-year-of-retirement.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Ageing Well & Later Life"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 201
+      },
+      "contentHash": "sha256:8a5d525f7401c28320a637c03b54de8b2d9f69eb81ea37bc946c2c7fd4dde1e5"
+    },
+    {
+      "id": "later-life.genealogy-research",
+      "name": "Genealogy Research",
+      "description": "Trace your family from a sheet of paper to well-proven records: free first steps, a log that saves repeat searches, the main kinds of record and stories worth sharing.",
+      "category": "personal",
+      "tags": [
+        "later-life",
+        "genealogy-research",
+        "retiree",
+        "everyone",
+        "researcher",
+        "family-tree",
+        "ancestry",
+        "census-records",
+        "archives",
+        "family-history"
+      ],
+      "skills": [
+        "Analysis",
+        "Family",
+        "Learning"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/later-life/genealogy-research.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Ageing Well & Later Life"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 202
+      },
+      "contentHash": "sha256:b11beffa0dd014656c3824f4eee8a5aa65c3e03da60a8b9eee76627e3222f376"
+    },
+    {
+      "id": "legal-compliance.trademark-registration-watching",
+      "name": "Trademark Registration & Watching",
+      "description": "Choose a name you can keep, register it where it matters and spot copies early: free first searches, a calm application, renewal dates nobody misses, and a plan for clashes.",
+      "category": "business",
+      "tags": [
+        "legal-compliance",
+        "trademark-registration-watching",
+        "founder",
+        "small-business",
+        "creative",
+        "trademark",
+        "brand-protection",
+        "intellectual-property",
+        "brand-name"
+      ],
+      "skills": [
+        "Entrepreneurship",
+        "Organisation",
+        "Expertise"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/legal-compliance/trademark-registration-watching.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Legal & Compliance"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 201
+      },
+      "contentHash": "sha256:a3d99be134b9cd8ef0d76e2adbc0098a22466c5842c516f617150a7647736c5d"
+    },
+    {
+      "id": "life-admin.emergency-document-binder",
+      "name": "Emergency Document Binder",
+      "description": "One place that tells a helper what to do if you are suddenly ill: contacts, medicines, key papers, bills, keys and clear first steps, with a tested copy and a routine that keeps it current.",
+      "category": "personal",
+      "tags": [
+        "life-admin",
+        "emergency-document-binder",
+        "everyone",
+        "parent",
+        "retiree",
+        "emergency-planning",
+        "documents",
+        "contacts",
+        "living-alone",
+        "medicines"
+      ],
+      "skills": [
+        "Organisation",
+        "Family",
+        "Practical Skills"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/life-admin/emergency-document-binder.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Life Admin & Paperwork"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 203
+      },
+      "contentHash": "sha256:443deee8e281a57ee6a19bf4beb9d9a574354b326cfeb09ede06601a6244cae8"
+    },
+    {
+      "id": "life-admin.leaving-home-admin-setup",
+      "name": "Leaving Home Admin Setup",
+      "description": "Your first home of your own without the paperwork panic: bank, tax number, tenancy, doctor, bills and post in your name, then a light routine and backup plans for your first year.",
+      "category": "personal",
+      "tags": [
+        "life-admin",
+        "leaving-home-admin-setup",
+        "student",
+        "everyone",
+        "first-home",
+        "renting",
+        "bills",
+        "young-adults",
+        "moving-out",
+        "paperwork"
+      ],
+      "skills": [
+        "Practical Skills",
+        "Money Management",
+        "Organisation"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/life-admin/leaving-home-admin-setup.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Life Admin & Paperwork"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 200
+      },
+      "contentHash": "sha256:78255d92d0965a2391b791bc6cec1d8a8cdd6a21def946ffff7139ec4d56eaf8"
+    },
+    {
+      "id": "life-admin.will-writing",
+      "name": "Will Writing",
+      "description": "A will that works, from first list to signed original: who gets what, executors and guardians, clear gifts, correct signing and witnesses, safe storage and a short yearly check.",
+      "category": "personal",
+      "tags": [
+        "life-admin",
+        "will-writing",
+        "everyone",
+        "parent",
+        "homeowner",
+        "wills",
+        "executors",
+        "guardians",
+        "inheritance",
+        "estate"
+      ],
+      "skills": [
+        "Organisation",
+        "Family",
+        "Money Management"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/life-admin/will-writing.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Life Admin & Paperwork"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 207
+      },
+      "contentHash": "sha256:580dd0fd2f2dcbb774478be78c84d25591afb98e69395dc96cb9053d800ecbdc"
+    },
+    {
+      "id": "lifelong-learning.university-application-process",
+      "name": "University Application Process",
+      "description": "A clear route from first ideas to a confirmed place: the right shortlist, a personal statement in your own words, references asked for early, interviews practised and offers answered on time.",
+      "category": "personal",
+      "tags": [
+        "lifelong-learning",
+        "university-application-process",
+        "student",
+        "parent",
+        "university",
+        "admissions",
+        "personal-statement",
+        "interviews",
+        "offers"
+      ],
+      "skills": [
+        "Learning",
+        "Organisation",
+        "Communication"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/lifelong-learning/university-application-process.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Lifelong Learning"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 198
+      },
+      "contentHash": "sha256:dd90f57aa79f30bd4644594a913375159a2a95865ec94b1b47dfcd50b561bde3"
+    },
+    {
+      "id": "lifelong-learning.university-study-skills",
+      "name": "University Study Skills",
+      "description": "The working habits behind a good degree: a term on one page, lecture notes you can still read, seminar preparation, sensible reading, planned essays, feedback you use and a way back when you fall behind.",
+      "category": "personal",
+      "tags": [
+        "lifelong-learning",
+        "university-study-skills",
+        "student",
+        "university",
+        "undergraduate",
+        "study-skills",
+        "essay-writing",
+        "seminars",
+        "time-management"
+      ],
+      "skills": [
+        "Learning",
+        "Focus",
+        "Discipline"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/lifelong-learning/university-study-skills.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Lifelong Learning"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 201
+      },
+      "contentHash": "sha256:421b2ad920257f311734e72944e315128c6d3466ac57dad8206a7d32ccde6999"
+    },
+    {
+      "id": "lifelong-learning.yearly-reading-challenge",
+      "name": "Yearly Reading Challenge",
+      "description": "A year of reading you enjoy: a goal that fits your life, a mixed list with free ways to get the books, a simple log, monthly pace checks and an honest look at which ones were worth the time.",
+      "category": "personal",
+      "tags": [
+        "lifelong-learning",
+        "yearly-reading-challenge",
+        "everyone",
+        "reading",
+        "books",
+        "library",
+        "reading-goal",
+        "book-log"
+      ],
+      "skills": [
+        "Learning",
+        "Focus",
+        "Discipline"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/lifelong-learning/yearly-reading-challenge.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Lifelong Learning"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 206
+      },
+      "contentHash": "sha256:192831f3e9d197e56123d1d5a944e701ee524a072f5906dc91f057c31082bcd7"
     },
     {
       "id": "management-consulting.benchmarking-studies",
@@ -25971,6 +27609,72 @@
       "contentHash": "sha256:30ca120b4d5b825944eadcdacf575217df95016e86d88f2075d68e24f37a5d6a"
     },
     {
+      "id": "marketing-brand.local-seo-business-listings",
+      "name": "Local SEO & Business Listings",
+      "description": "Be easy to find when somebody nearby needs you: correct map listings, true opening hours, fair reviews with good replies, useful location pages, and a short monthly check.",
+      "category": "business",
+      "tags": [
+        "marketing-brand",
+        "local-seo-business-listings",
+        "small-business",
+        "freelancer",
+        "google-maps",
+        "reviews",
+        "local-search",
+        "opening-hours"
+      ],
+      "skills": [
+        "Technology",
+        "Entrepreneurship",
+        "Analysis"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/marketing-brand/local-seo-business-listings.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Marketing & Brand"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 200
+      },
+      "contentHash": "sha256:f2e2dbf72db1599a4f78d2b5ecbd76a84a132e1d886880978aab9abdbca435ae"
+    },
+    {
+      "id": "marketing-brand.organic-social-media-marketing",
+      "name": "Organic Social Media Marketing",
+      "description": "A steady, unpaid way to show up on social media: one channel you can keep up, posts your customers care about, quick replies, safe accounts and a short look at what works.",
+      "category": "business",
+      "tags": [
+        "marketing-brand",
+        "organic-social-media-marketing",
+        "small-business",
+        "creative",
+        "team",
+        "social-media",
+        "content-planning",
+        "engagement"
+      ],
+      "skills": [
+        "Creativity",
+        "Communication",
+        "Entrepreneurship"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/marketing-brand/organic-social-media-marketing.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Marketing & Brand"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 200
+      },
+      "contentHash": "sha256:d813c961a1137ec7ff4def354c595552e2b571441919d35c05a55279c8250bb5"
+    },
+    {
       "id": "mental-wellbeing.adult-adhd-self-management",
       "name": "Adult ADHD Self-Management",
       "description": "A well-prepared adult ADHD assessment, medication decided and tracked with your prescriber, and the capture, calendar, time and home systems that work with an ADHD brain at work and at home.",
@@ -27269,6 +28973,209 @@
         "totalTasks": 201
       },
       "contentHash": "sha256:31bdc0ad9f92b7b9200d72a23ec1dd8409a8d0e8c655bd4dbe8c8cb20bf43439"
+    },
+    {
+      "id": "nature-outdoors.angling-recreational-fishing",
+      "name": "Angling and Recreational Fishing",
+      "description": "Fishing from first knots to your own season: rules and licences checked, borrowed kit, a safe first trip, simple methods and kind handling of every fish.",
+      "category": "personal",
+      "tags": [
+        "nature-outdoors",
+        "angling-recreational-fishing",
+        "everyone",
+        "fishing",
+        "angling",
+        "sea-fishing",
+        "freshwater-fishing",
+        "catch-and-release",
+        "beginners"
+      ],
+      "skills": [
+        "Practical Skills",
+        "Mindfulness",
+        "Learning"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/nature-outdoors/angling-recreational-fishing.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Nature & Outdoors"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 202
+      },
+      "contentHash": "sha256:0b6734569a8c36bd1ee284821d49b2d1767e7f7ce0ea152744159949788be0d4"
+    },
+    {
+      "id": "nature-outdoors.day-hiking",
+      "name": "Day Hiking",
+      "description": "Day walks that fit your legs, your weather and your transport: easy first outings, honest time estimates, a simple day bag, safety habits and a growing list of favourite routes.",
+      "category": "personal",
+      "tags": [
+        "nature-outdoors",
+        "day-hiking",
+        "everyone",
+        "walking",
+        "hiking",
+        "beginner-hiker",
+        "route-planning",
+        "car-free"
+      ],
+      "skills": [
+        "Fitness",
+        "Practical Skills",
+        "Mindfulness"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/nature-outdoors/day-hiking.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Nature & Outdoors"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 200
+      },
+      "contentHash": "sha256:3d24516f863d8aece3a4763bd689b0832d3b1c2bd720d8400eaa2817e684db45"
+    },
+    {
+      "id": "nature-outdoors.family-camping-trips",
+      "name": "Family Camping Trips",
+      "description": "Camp with children and enjoy it: free practice nights, a first site close to home, warm and dry beds, simple camp meals, fire and stove safety, and plenty to do whatever the weather.",
+      "category": "personal",
+      "tags": [
+        "nature-outdoors",
+        "family-camping-trips",
+        "parent",
+        "children",
+        "family-tent",
+        "camp-cooking",
+        "first-time-campers",
+        "low-budget"
+      ],
+      "skills": [
+        "Practical Skills",
+        "Family",
+        "Organisation"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/nature-outdoors/family-camping-trips.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Nature & Outdoors"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 200
+      },
+      "contentHash": "sha256:b821d2042d4b4505498d769739ba64a0a2041f1959417abb24187e6a9ccf5c99"
+    },
+    {
+      "id": "nature-outdoors.grow-your-own-vegetables",
+      "name": "Grow Your Own Vegetables",
+      "description": "Food from a windowsill, a balcony or a bed: a sowing calendar for your own climate, soil you can trust, simple pest checks and something to pick through the year.",
+      "category": "personal",
+      "tags": [
+        "nature-outdoors",
+        "grow-your-own-vegetables",
+        "everyone",
+        "homeowner",
+        "vegetables",
+        "container-gardening",
+        "seeds",
+        "compost",
+        "kitchen-garden",
+        "fruit"
+      ],
+      "skills": [
+        "Practical Skills",
+        "Nutrition",
+        "Learning"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/nature-outdoors/grow-your-own-vegetables.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Nature & Outdoors"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 200
+      },
+      "contentHash": "sha256:3c823e4efeb039ccc0eff362259c26eca3d5830ead92dd18c84253c708c94865"
+    },
+    {
+      "id": "partnerships-bd.referral-partner-network",
+      "name": "Referral Partner Network",
+      "description": "Build a small circle of people who send you the right clients, and look after it: honest thank-yous, client permission, fair rules on fees, and routines that fit a busy week.",
+      "category": "business",
+      "tags": [
+        "partnerships-bd",
+        "referral-partner-network",
+        "small-business",
+        "freelancer",
+        "agency",
+        "referrals",
+        "word-of-mouth",
+        "networking",
+        "finding-clients"
+      ],
+      "skills": [
+        "Connection",
+        "Entrepreneurship",
+        "Communication"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/partnerships-bd/referral-partner-network.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Partnerships & Business Development"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 201
+      },
+      "contentHash": "sha256:bd952052ba97591ee9bb8acd0b5de83290be8c765fe3c240199694292dc5ce9e"
+    },
+    {
+      "id": "people-hr.new-starter-onboarding",
+      "name": "New Starter Onboarding",
+      "description": "Everything ready before someone starts, a first day that feels planned, a named person to ask, and check-ins through the first ninety days that help people settle.",
+      "category": "business",
+      "tags": [
+        "people-hr",
+        "new-starter-onboarding",
+        "manager",
+        "team",
+        "small-business",
+        "induction",
+        "first-day",
+        "buddy",
+        "team-plan"
+      ],
+      "skills": [
+        "Leadership",
+        "Communication",
+        "Organisation"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/people-hr/new-starter-onboarding.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "People & HR"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 205
+      },
+      "contentHash": "sha256:d318985d305f9a9bd2476cf47bee7f0e9c9eb2b07d77b9805832c5070a49dc04"
     },
     {
       "id": "personal-finance.annual-money-plan-review",
@@ -28863,6 +30770,240 @@
         "totalTasks": 202
       },
       "contentHash": "sha256:003a723bac512baee250f2a757a587f7360a74eb5b8064273bf386a2e0af2c2e"
+    },
+    {
+      "id": "personal-growth.habit-building-system",
+      "name": "Habit Building System",
+      "description": "One habit at a time, made small enough for bad days: a clear cue, a two-minute version, a simple tracker and a home set up to help, with plans for missed days, busy seasons and different lives.",
+      "category": "personal",
+      "tags": [
+        "personal-growth",
+        "habit-building-system",
+        "everyone",
+        "habits",
+        "habit-tracker",
+        "routines",
+        "small-steps",
+        "motivation"
+      ],
+      "skills": [
+        "Discipline",
+        "Self-Care",
+        "Focus"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/personal-growth/habit-building-system.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Character & Personal Growth"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 204
+      },
+      "contentHash": "sha256:c0529c2825eef79947f183f7e1d01b078d62a734a6f2588bba082c36c6e8b71b"
+    },
+    {
+      "id": "personal-growth.overcoming-procrastination",
+      "name": "Overcoming Procrastination",
+      "description": "A calm way to get stuck tasks moving: a list of what you avoid and why, five-minute starts, small next steps, a weekly catch-up hour, and plans for essays, forms, calls and things with no deadline.",
+      "category": "personal",
+      "tags": [
+        "personal-growth",
+        "overcoming-procrastination",
+        "everyone",
+        "student",
+        "procrastination",
+        "getting-started",
+        "deadlines",
+        "motivation"
+      ],
+      "skills": [
+        "Focus",
+        "Discipline",
+        "Resilience"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/personal-growth/overcoming-procrastination.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Character & Personal Growth"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 208
+      },
+      "contentHash": "sha256:8b943e92c6024593680eddd5073ebb2c9d8d6d39ae849ba3daafbf4c22bf75cc"
+    },
+    {
+      "id": "personal-growth.public-speaking-courage",
+      "name": "Public Speaking Courage",
+      "description": "Steady practice for anyone nervous about speaking to a group: small first steps, a ladder of growing audiences, simple ways to calm body and mind, and plans for class talks, work updates, toasts and readings.",
+      "category": "personal",
+      "tags": [
+        "personal-growth",
+        "public-speaking-courage",
+        "everyone",
+        "student",
+        "knowledge-worker",
+        "public-speaking",
+        "nerves",
+        "presentations"
+      ],
+      "skills": [
+        "Communication",
+        "Resilience",
+        "Leadership"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/personal-growth/public-speaking-courage.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Character & Personal Growth"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 208
+      },
+      "contentHash": "sha256:4b559f553ec1669d0f5db522cda1ec5c0820be23240feaa36b2c0d721eb2b336"
+    },
+    {
+      "id": "personal-growth.yearly-goal-setting",
+      "name": "Yearly Goal Setting",
+      "description": "A few goals you chose yourself, each with a clear finish line, quarterly steps and a fixed slot in the week, plus honest check-ins and a kind way to change course when life does.",
+      "category": "personal",
+      "tags": [
+        "personal-growth",
+        "yearly-goal-setting",
+        "everyone",
+        "goals",
+        "new-year",
+        "resolutions",
+        "quarterly-planning",
+        "progress-tracking"
+      ],
+      "skills": [
+        "Discipline",
+        "Focus",
+        "Organisation"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/personal-growth/yearly-goal-setting.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Character & Personal Growth"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 207
+      },
+      "contentHash": "sha256:0d042a88d007e467ec17f8411c7be325fb39a6cd9a99592fde6db114f81184f5"
+    },
+    {
+      "id": "pets-animals.freshwater-aquarium",
+      "name": "Freshwater Aquarium",
+      "description": "From an empty corner to a healthy freshwater tank: your tap water, the fishless cycle, fish that get along, simple plants and a weekly routine you can keep.",
+      "category": "personal",
+      "tags": [
+        "pets-animals",
+        "freshwater-aquarium",
+        "everyone",
+        "aquarium",
+        "fishkeeping",
+        "fish-tank",
+        "tropical-fish",
+        "aquatic-plants",
+        "water-testing"
+      ],
+      "skills": [
+        "Practical Skills",
+        "Learning",
+        "Discipline"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/pets-animals/freshwater-aquarium.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Pets & Animals"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 202
+      },
+      "contentHash": "sha256:0a9d3b26ef01422da5fcb1e62b6c8ff2bc723f8cf164877ce5e2027b921aac95"
+    },
+    {
+      "id": "pets-animals.kitten-first-year",
+      "name": "Kitten First Year",
+      "description": "A gentle plan for a kitten's first twelve months: one safe room, litter tray habits, vet and neutering dates, daily play, and the indoor or outdoor decision.",
+      "category": "personal",
+      "tags": [
+        "pets-animals",
+        "kitten-first-year",
+        "everyone",
+        "kitten",
+        "cats",
+        "litter-training",
+        "neutering",
+        "indoor-cat",
+        "kitten-care"
+      ],
+      "skills": [
+        "Practical Skills",
+        "Discipline",
+        "Family"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/pets-animals/kitten-first-year.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Pets & Animals"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 201
+      },
+      "contentHash": "sha256:52747e915a63f7bab3444b3f31a6a55a1604511e58419b4f7af43e0830081632"
+    },
+    {
+      "id": "pets-animals.puppy-first-year",
+      "name": "Puppy First Year",
+      "description": "A calm plan for a puppy's first twelve months: toilet training, kind socialising, vet dates, sleep, chewing and the early manners that make a dog easy to live with.",
+      "category": "personal",
+      "tags": [
+        "pets-animals",
+        "puppy-first-year",
+        "everyone",
+        "parent",
+        "puppy",
+        "dogs",
+        "toilet-training",
+        "socialisation",
+        "puppy-training"
+      ],
+      "skills": [
+        "Practical Skills",
+        "Discipline",
+        "Family"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/pets-animals/puppy-first-year.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Pets & Animals"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 204
+      },
+      "contentHash": "sha256:4106e2cec79ee647b94942ea6615dfe26459150667b5e49003df378ada6a5b87"
     },
     {
       "id": "physical-health.alcohol-reduction-for-health",
@@ -42855,6 +44996,40 @@
       "contentHash": "sha256:8ba774b0414e0a360ec6580b4709b6fac79a6966c945a2c31cb7aa617bf9f2c8"
     },
     {
+      "id": "science-research.scientific-manuscript-writing",
+      "name": "Scientific Manuscript Writing",
+      "description": "Turn finished research into a clear, honest paper: one message, figures in order, a full draft, calm rounds with co-authors, and the checks that matter before anyone submits it.",
+      "category": "business",
+      "tags": [
+        "science-research",
+        "scientific-manuscript-writing",
+        "researcher",
+        "student",
+        "academic-writing",
+        "research-paper",
+        "co-authors",
+        "science-writing",
+        "publishing"
+      ],
+      "skills": [
+        "Expertise",
+        "Communication",
+        "Analysis"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/science-research/scientific-manuscript-writing.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Science & Research"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 200
+      },
+      "contentHash": "sha256:900a9fc7eb037fe3d2eb1ce3a9cb30f0d8237904b0031dad2e93eb5c19e5dbc5"
+    },
+    {
       "id": "software-engineering.api-design-versioning",
       "name": "API Design & Versioning",
       "description": "An API inventory, a style guide, one error format and a written versioning policy, plus the checks, deprecation routines and design skills that let your APIs change without breaking clients.",
@@ -46160,6 +48335,40 @@
       "contentHash": "sha256:3dc9bc28d9395c2b7ca4012245d8e0b62aef53c4116f9987bb185cc3f7cee7aa"
     },
     {
+      "id": "supply-chain.inventory-management",
+      "name": "Inventory Management",
+      "description": "Know what stock you have, where it is and what it is worth, so you can sell or make things without running out or leaving cash asleep on the shelf.",
+      "category": "business",
+      "tags": [
+        "supply-chain",
+        "inventory-management",
+        "small-business",
+        "enterprise",
+        "stock-control",
+        "stock-records",
+        "stock-value",
+        "spreadsheet",
+        "team-plan"
+      ],
+      "skills": [
+        "Organisation",
+        "Analysis",
+        "Money Management"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/supply-chain/inventory-management.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Supply Chain & Procurement"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 205
+      },
+      "contentHash": "sha256:eae77e9de4d55173c864169234ff8e200ad5a338136b34f6e8081c64ebd4f22e"
+    },
+    {
       "id": "tech-certifications.aws-cloud-practitioner",
       "name": "AWS Cloud Practitioner",
       "description": "A complete route to AWS Certified Cloud Practitioner: a guarded free-tier account, the four exam domains studied in order, weekly practice, hands-on labs, booking, exam day and the badge.",
@@ -47776,6 +49985,105 @@
         "totalTasks": 203
       },
       "contentHash": "sha256:3f4d2c0b115540c4462f451eae9a613b38dea83f9d049fcbccdd5bf782cec642"
+    },
+    {
+      "id": "travel-adventure.family-holiday-planning",
+      "name": "Family Holiday Planning",
+      "description": "Holidays with children that everyone enjoys: fair choices, stays that suit small people, papers and insurance sorted early, calm travel days, and simple routines while you are away.",
+      "category": "personal",
+      "tags": [
+        "travel-adventure",
+        "family-holiday-planning",
+        "parent",
+        "children",
+        "family-travel",
+        "school-holidays",
+        "travel-with-kids",
+        "low-budget"
+      ],
+      "skills": [
+        "Organisation",
+        "Family",
+        "Money Management"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/travel-adventure/family-holiday-planning.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Travel & Adventure"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 199
+      },
+      "contentHash": "sha256:0a0090df397d74472ec773c3d68fa09e141c31cf1ad31bfcd1633c9068e5ac70"
+    },
+    {
+      "id": "travel-adventure.long-haul-trip-planning",
+      "name": "Long-Haul Trip Planning",
+      "description": "Plan far-away trips with fewer nasty surprises: dates and time zones, flights and stopovers, entry papers, vaccines, insurance, jet lag, comfort on board and multi-stop routes you can keep up with.",
+      "category": "personal",
+      "tags": [
+        "travel-adventure",
+        "long-haul-trip-planning",
+        "everyone",
+        "long-flights",
+        "jet-lag",
+        "stopovers",
+        "multi-stop",
+        "travel-documents"
+      ],
+      "skills": [
+        "Organisation",
+        "Money Management",
+        "Learning"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/travel-adventure/long-haul-trip-planning.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Travel & Adventure"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 200
+      },
+      "contentHash": "sha256:aa36069e2ff50dfbccb01e2e0bae5216f59889f91a7b53c694e4a50d02ed3bc8"
+    },
+    {
+      "id": "travel-adventure.solo-travel",
+      "name": "Solo Travel",
+      "description": "Travel alone with confidence: small practice trips, stays that suit one person, a check-in plan with someone at home, safe arrivals, and easy ways to meet people or enjoy your own company.",
+      "category": "personal",
+      "tags": [
+        "travel-adventure",
+        "solo-travel",
+        "everyone",
+        "solo-traveller",
+        "travelling-alone",
+        "personal-safety",
+        "first-solo-trip",
+        "meeting-people"
+      ],
+      "skills": [
+        "Resilience",
+        "Organisation",
+        "Connection"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/travel-adventure/solo-travel.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Travel & Adventure"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 199
+      },
+      "contentHash": "sha256:edfe4184c7440d845402018f49646089332c1624f88372947625e056bd1690ef"
     },
     {
       "id": "wealth-investing.active-trading-rules",
@@ -49407,6 +51715,105 @@
         "totalTasks": 197
       },
       "contentHash": "sha256:80e0e967ff78e510d910cc4a29a889a2e9616a002d4b4f9d63ed4efd4bdeb11c"
+    },
+    {
+      "id": "writing-storytelling.daily-journal-writing",
+      "name": "Daily Journal Writing Practice",
+      "description": "A journal you actually keep: a first entry tonight, a format that suits you, prompts for empty days, privacy sorted out, and a habit of reading back so the pages are of use.",
+      "category": "personal",
+      "tags": [
+        "writing-storytelling",
+        "daily-journal-writing",
+        "everyone",
+        "journal",
+        "journaling",
+        "diary",
+        "reflection",
+        "prompts"
+      ],
+      "skills": [
+        "Mindfulness",
+        "Creativity",
+        "Discipline"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/writing-storytelling/daily-journal-writing.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Writing & Storytelling"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 200
+      },
+      "contentHash": "sha256:d2c9d5c48974ad03d4bd8e83b7ab099d665a7d4aa2a973413357b52b7d8bb678"
+    },
+    {
+      "id": "writing-storytelling.first-novel-draft",
+      "name": "First Novel Draft",
+      "description": "From a one-line idea to a finished rough draft: a small writing rhythm you can keep, a plan or a way of doing without one, a scene list, and a way through the messy middle.",
+      "category": "personal",
+      "tags": [
+        "writing-storytelling",
+        "first-novel-draft",
+        "creative",
+        "everyone",
+        "novel",
+        "fiction",
+        "first-draft",
+        "word-count"
+      ],
+      "skills": [
+        "Creativity",
+        "Discipline",
+        "Focus"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/writing-storytelling/first-novel-draft.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Writing & Storytelling"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 197
+      },
+      "contentHash": "sha256:e503957ad0d51b7d1ab60cfccaa4cbdbe48e61a4df10b4fc66afc3c7174fa784"
+    },
+    {
+      "id": "writing-storytelling.memoir-writing",
+      "name": "Memoir Writing",
+      "description": "Your life story on paper, a little at a time: memories gathered, one part of your life chosen, hard truths and family handled with care, and chapters shaped into a finished book.",
+      "category": "personal",
+      "tags": [
+        "writing-storytelling",
+        "memoir-writing",
+        "everyone",
+        "retiree",
+        "memoir",
+        "life-story",
+        "life-writing",
+        "autobiography"
+      ],
+      "skills": [
+        "Creativity",
+        "Family",
+        "Discipline"
+      ],
+      "version": "1.0.0",
+      "path": "blueprints/writing-storytelling/memoir-writing.md",
+      "author": "Aurum Technology",
+      "starterSummary": {
+        "pillars": [
+          "Writing & Storytelling"
+        ],
+        "totalAreas": 1,
+        "totalProjects": 50,
+        "totalTasks": 201
+      },
+      "contentHash": "sha256:ccebfd5810ad5beac8201b7689151cbb7ac8173ff569dc4562123379ea0a11ab"
     }
   ]
 }

@@ -1,0 +1,278 @@
+[
+  {
+    "id": "arts-music.piano-learning-practice",
+    "status": "fixed",
+    "reason": "Pain, numbness and tingling already go to a doctor or physiotherapist; buying an old piano had no word on ivory keys, which some countries restrict",
+    "changes": [
+      "'Second-hand piano checked by a technician': very old pianos may have ivory keys, so ask the seller and check the official rules before paying"
+    ],
+    "sources": [
+      "https://www.gov.uk/guidance/dealing-in-items-containing-ivory-or-made-of-ivory",
+      "https://www.hss.edu/health-library/move-better/injury-prevention-tips-for-musicians"
+    ]
+  },
+  {
+    "id": "arts-music.guitar-learning-practice",
+    "status": "fixed",
+    "reason": "Hand and wrist pain well covered and kept apart from normal fingertip soreness; playing outdoors lacked a warning about mains amplifiers in the wet",
+    "changes": [
+      "'Singalong evening with eight easy songs': never use a mains amplifier in the wet"
+    ],
+    "sources": [
+      "https://www.prosoundweb.com/serious-business-stopping-hums-buzzes-shocks-on-stage-safely/",
+      "https://www.hss.edu/health-library/move-better/injury-prevention-tips-for-musicians"
+    ]
+  },
+  {
+    "id": "arts-music.singing-voice-training",
+    "status": "fixed",
+    "reason": "Voice care is sound (no singing through pain, hoarseness over two to three weeks goes to a doctor); two warning signs were missing",
+    "changes": [
+      "'Voice care rules on one card': a lump in the neck or coughing blood added to the reasons to see a doctor sooner"
+    ],
+    "sources": [
+      "https://www.nidcd.nih.gov/health/hoarseness"
+    ]
+  },
+  {
+    "id": "arts-music.observational-drawing-practice",
+    "status": "fixed",
+    "reason": "Suggested sketching strangers at school gates; no source needed, ordinary good sense about children",
+    "changes": [
+      "'Pocket sketching in queues and waiting rooms': school gates replaced by cafés",
+      "Same project: do not draw other people's children unless a parent has agreed",
+      "'First life drawing session': the task now asks the organiser about age limits"
+    ],
+    "sources": []
+  },
+  {
+    "id": "arts-music.photography-skill-building",
+    "status": "fixed",
+    "reason": "Consent advice was good but left out airports, military sites and publishing pictures of people; a night task could mean photographing into a home",
+    "changes": [
+      "'Asking before you photograph people': airports, government, police and military sites added, and a check on written permission before publishing or selling",
+      "'Night pictures without flash': never point the camera into somebody's home",
+      "Same project: the 'lit window' task now says shop window, bus shelter or street lamp"
+    ],
+    "sources": [
+      "https://www.edoeb.admin.ch/en/photos-and-privacy",
+      "https://www.oaic.gov.au/privacy/guidance-and-advice/posting-photos-and-videos",
+      "https://www.osac.gov/Content/Report/e6ffb758-b903-406f-9c4b-15f4ad92281e"
+    ]
+  },
+  {
+    "id": "languages-culture.spanish-language-learning",
+    "status": "fixed",
+    "reason": "Two language facts were off; the rest of the grammar and usage I checked is right",
+    "changes": [
+      "'Which Spanish to learn first': vosotros is used in most of Spain, not all of it",
+      "'Spanish nouns, articles and endings that agree': corrected why agua takes el (the word begins with a stressed a)"
+    ],
+    "sources": [
+      "https://www.rae.es/dpd/vosotros",
+      "https://www.rae.es/dpd/seseo",
+      "https://www.rae.es/dpd/el",
+      "https://www.rae.es/dpd/agua"
+    ]
+  },
+  {
+    "id": "languages-culture.french-language-learning",
+    "status": "fixed",
+    "reason": "The model letter ending was a formula the French language authorities advise against; three organisations were named as recommendations",
+    "changes": [
+      "'Formal letter written the French way': closing corrected to 'je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées'",
+      "'French lessons that fit your level, week and budget': Alliance Française replaced by French cultural centres",
+      "'Daily French habit with one free source': TV5MONDE and RFI replaced by public broadcasters",
+      "'Slow French news twice a week': RFI replaced by public radio"
+    ],
+    "sources": [
+      "https://www.dictionnaire-academie.fr/article/QR_0025",
+      "https://vitrinelinguistique.oqlf.gouv.qc.ca/22101/la-redaction-et-la-communication/redaction-administrative-et-commerciale/correspondance/lettre/formules-de-salutation-dans-la-lettre",
+      "https://www.laposte.fr/conseils-pratiques/rediger-une-lettre-formelle-quelles-formules-de-politesse"
+    ]
+  },
+  {
+    "id": "personal-growth.yearly-goal-setting",
+    "status": "fixed",
+    "reason": "Weight and food goals already went to a doctor or nurse; nothing for people with a past eating disorder. If-then planning claim is supported",
+    "changes": [
+      "'Starting numbers for every goal': anyone who has had an eating disorder agrees a food or weight goal with their care team first"
+    ],
+    "sources": [
+      "https://psychiatry.duke.edu/blog/trouble-tracking",
+      "https://cancercontrol.cancer.gov/brp/research/constructs/implementation-intentions"
+    ]
+  },
+  {
+    "id": "personal-growth.habit-building-system",
+    "status": "publish",
+    "reason": "All four study claims are accurate and worded as single studies or suggestions: missed days, time to form a habit, the gym audiobook, changing habits after a move",
+    "changes": [],
+    "sources": [
+      "https://bps.org.uk/research-digest/how-form-habit",
+      "https://www.scientificamerican.com/article/how-long-does-it-really-take-to-form-a-habit/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4381662/",
+      "https://researchportal.bath.ac.uk/en/publications/empowering-interventions-to-promote-sustainable-lifestyles-testin/"
+    ]
+  },
+  {
+    "id": "personal-growth.overcoming-procrastination",
+    "status": "fixed",
+    "reason": "Quoted a deadline study that was retracted on 2 September 2026 after signs of data tampering; also told people to throw away envelopes of official letters. Self-forgiveness study claim is supported",
+    "changes": [
+      "'Deadlines of your own that hold': the retracted study removed, with no research claim put in its place",
+      "'Pile of unopened letters dealt with': envelopes of official letters are kept, not thrown away",
+      "Same project: the postmark can show when a letter was sent"
+    ],
+    "sources": [
+      "https://retractionwatch.com/2026/09/03/procrastination-study-duke-dan-ariely-psychological-science-data-colada-tampering-retraction/",
+      "https://datacolada.org/138",
+      "https://labor.maryland.gov/uiappeals/decisions/8-806.shtml",
+      "https://bps.org.uk/research-digest/cure-procrastination-forgive-yourself"
+    ]
+  },
+  {
+    "id": "personal-growth.public-speaking-courage",
+    "status": "fixed",
+    "reason": "Chest pain was treated as a routine doctor's visit; a study was quoted without the later repeat that did not find the main effect; one club brand was recommended",
+    "changes": [
+      "'Shaking hands, dry mouth and a red face': urgent medical help for chest pain or trouble breathing",
+      "'Nerves and excitement told apart': says a later repeat changed how speakers felt but not how listeners rated them; 'warm hands' corrected to 'sweaty hands'",
+      "'Speaking club visits': Toastmasters replaced by neutral wording",
+      "'Three minutes at a public meeting': take advice before accusing a named person"
+    ],
+    "sources": [
+      "https://www.nhs.uk/symptoms/chest-pain",
+      "https://pubmed.ncbi.nlm.nih.gov/24364682/",
+      "https://reference-global.com/article/10.58734/plc-2025-0011",
+      "https://crisp.org.uiowa.edu/sites/crisp.org.uiowa.edu/files/2020-04/15.4.pdf"
+    ]
+  },
+  {
+    "id": "lifelong-learning.yearly-reading-challenge",
+    "status": "fixed",
+    "reason": "Low mood note did not mention self-harm. Project Gutenberg and LibriVox left in: free volunteer projects, not companies, with a copyright note beside them",
+    "changes": [
+      "'Reading through a hard time': emergency number or a crisis line for anyone thinking of harming themselves"
+    ],
+    "sources": []
+  },
+  {
+    "id": "writing-storytelling.first-novel-draft",
+    "status": "publish",
+    "reason": "Low risk; notes on privacy, defamation and quoting other people's work are already there; word-count sums are right",
+    "changes": [],
+    "sources": []
+  },
+  {
+    "id": "writing-storytelling.daily-journal-writing",
+    "status": "fixed",
+    "reason": "Distress is handled well in most places; the new-parent plan and the journal circle did not say what to do in a crisis",
+    "changes": [
+      "'Two lines a day for tired parents': emergency number or crisis line for thoughts of harming yourself or a child",
+      "'A small journal circle': the promise of privacy stops if somebody is in danger"
+    ],
+    "sources": [
+      "https://www.nhs.uk/mental-health/conditions/post-natal-depression/symptoms/",
+      "https://www.hse.ie/conditions/postnatal-depression/"
+    ]
+  },
+  {
+    "id": "writing-storytelling.memoir-writing",
+    "status": "fixed",
+    "reason": "Suggested legal risk starts only when a book is posted or sold; under UK and Irish defamation law showing one other person can be enough, and court orders can forbid sharing (UK and US examples)",
+    "changes": [
+      "'Legal check before anything goes public': showing pages counts too, and in many countries even a few copies can",
+      "Same project: ask a lawyer before sharing a page if a court case, police investigation or family court order is part of the story",
+      "'A small printed edition for the people in it': legal check first if a page accuses or exposes somebody, however few copies",
+      "'A life-writing circle': danger or thoughts of self-harm come before the privacy rule"
+    ],
+    "sources": [
+      "https://gowlingwlg.com/en-gb/insights-resources/articles/2024/the-libel-bible-a-deeper-look-at-publication/",
+      "https://www.irishstatutebook.ie/2009/en/act/pub/0031/sec0006.html",
+      "https://www.gregoryforman.com/blog/2025/08/court-of-appeals-affirms-mother-can-be-held-in-contempt-for-self-publishing-book-critical-of-father/",
+      "https://transparencyproject.org.uk/contempt-of-court-by-publication-of-information-relating-to-family-children-proceedings-a-simple-question-without-a-simple-answer/"
+    ]
+  },
+  {
+    "id": "faith-meaning.daily-prayer-practice",
+    "status": "fixed",
+    "reason": "No single tradition assumed; prayer while counting pills risked a medicine mistake, the new-baby note lacked an emergency step, and one line ruled on what counts as prayer",
+    "changes": [
+      "'Prayer for carers with broken days': 'while pills are counted' became 'while the kettle boils'",
+      "Same project: give medicines, lifting and bathing your whole attention, and pray before or after",
+      "'Prayer in a baby's first year': emergency number for thoughts of harming yourself or the baby",
+      "'Prayer in illness and recovery': a short, whispered or lying-down prayer 'may be all that is asked of you', not 'still counts as prayer'"
+    ],
+    "sources": [
+      "https://www.nhs.uk/mental-health/conditions/post-natal-depression/symptoms/"
+    ]
+  },
+  {
+    "id": "faith-meaning.scripture-reading-plan",
+    "status": "fixed",
+    "reason": "Traditions treated evenly and the book, chapter and page counts are right; the Ramadan fasting note covered only health conditions",
+    "changes": [
+      "'The Quran through Ramadan': people who are pregnant or take regular medicine also speak to a doctor before fasting"
+    ],
+    "sources": [
+      "https://guysandstthomas.nhs.uk/health-information/taking-medicines-during-ramadan",
+      "https://www.tommys.org/pregnancy-information/about-us/tommys-midwives-blog/ramadan-and-pregnancy-should-i-be-fasting",
+      "https://old.sgpc.net/rehat_maryada/section_three_chap_five.html",
+      "https://en.wikipedia.org/wiki/Sadharan_Paath"
+    ]
+  },
+  {
+    "id": "faith-meaning.quran-recitation-memorisation",
+    "status": "fixed",
+    "reason": "Terms, page, surah and verse counts are right and rulings go to a teacher; one line stated a rule on Al-Fatihah that the schools do not share, and a letter was ambiguous. A qualified teacher has not reviewed this file",
+    "changes": [
+      "'Al-Fatihah checked word by word': no longer says every worshipper recites it in every unit of prayer",
+      "'Echo, heavy and light letters': the qalqalah letter is the heavy taa, not the light one",
+      "'Manners of recitation, asked and written down': ask how to keep and dispose of copied pages",
+      "'New, recent and old, a three-part daily plan': ask your teacher about menstruation, childbirth or illness, since schools differ",
+      "'First recitation in front of others': communities differ on mixed gatherings, so ask your teacher",
+      "'Small portions for busy parents and workers': 'wash up' became 'wash the dishes', because in US English it means washing yourself"
+    ],
+    "sources": [
+      "https://seekersguidance.org/answers/hanafi-fiqh/reciting-the-fatiha-behind-the-imam-ruling-maintaining-concentration/",
+      "https://seekersguidance.org/answers/shafii-fiqh/follower-reciting-al-fatiha-in-the-shafii-school/",
+      "https://www.leader.ir/en/book/241?sn=32513",
+      "https://surahquran.com/Tajweed/qalqalah-en.html",
+      "https://fiqh.islamonline.net/en/how-to-dispose-of-papers-containing-sacred-texts",
+      "https://seekersguidance.org/answers/purity/is-it-permissible-to-recite-quran-while-menstruating/",
+      "https://islamqa.org/hanafi/qibla-hanafi/35079/can-a-hanafi-student-memorizing-the-quran-follow-the-maliki-school-recite-during-menstruation/",
+      "https://tanzil.net/docs/medina_mushaf"
+    ]
+  },
+  {
+    "id": "faith-meaning.core-values-clarification",
+    "status": "fixed",
+    "reason": "Low risk; the line about frightening rules at home said only 'look for outside help'",
+    "changes": [
+      "'Household values agreed together': names a domestic abuse service and the emergency number"
+    ],
+    "sources": []
+  },
+  {
+    "id": "community-volunteering.weekly-volunteering-commitment",
+    "status": "fixed",
+    "reason": "Had a safeguarding project, but its practice example could be a real case discussed with another volunteer, and it did not cover a worry about the lead, time alone, gifts or messages",
+    "changes": [
+      "'Safeguarding basics for volunteers': the practice example is made up, not a real case (milestone and task)",
+      "Same project: listen without pressing, do not ask around, who to go to if the worry is about the lead, and rules on time alone, lifts, gifts, money and private messages",
+      "'Listening on shift without fixing': tell the person on duty at once about harm or suicidal talk, and call emergency services if danger is immediate",
+      "'Raising a problem in a volunteer role': do not ask other volunteers when it is about harm or abuse",
+      "'Buddying a new volunteer': ask first about messages, lifts and time alone if the newcomer is under eighteen",
+      "'One hour of help given this week': litter picking needs strong gloves and distance from traffic, and needles are left for the local authority"
+    ],
+    "sources": [
+      "https://learning.nspcc.org.uk/research-resources/safeguarding-frequently-asked-questions",
+      "https://learning.nspcc.org.uk/safeguarding-child-protection/lone-working",
+      "https://learning.nspcc.org.uk/safeguarding-child-protection/preventing-abuse-positions-of-trust",
+      "https://volunteer-operator-manual.redcross.org.uk/home-page/training-and-advice/advice-for-operators/safeguarding/how-to-respond-to-a-disclosure",
+      "https://thirtyoneeight.org/help-and-resources/knowledge-hub/responding-to-concerns/respond/disclosure-of-abuse",
+      "https://www.northnorthants.gov.uk/street-cleansing/community-litter-picks"
+    ]
+  }
+]

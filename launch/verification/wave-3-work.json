@@ -1,0 +1,264 @@
+[
+  {
+    "id": "freelance-agency.freelance-day-rate-setting",
+    "status": "fixed",
+    "reason": "Good on competition law between freelancers, benefits and pensions; the tax sum would have left people short, and employment status, visas and tax-inclusive prices were missing",
+    "changes": [
+      "Floor rate: tax comes out of what clients pay, so divide by what is left (25 per cent set aside means 30,000 of costs needs 40,000, not 37,500); task reworded to match",
+      "Long booking: long, regular work for one client can mean being taxed or treated as an employee, so ask first",
+      "Side work: check that a visa or permit allows self-employed work",
+      "Public prices: ask how prices must be shown, because prices aimed at the public often have to include VAT or sales tax"
+    ],
+    "sources": [
+      "https://www.gov.uk/guidance/check-employment-status-for-tax",
+      "https://www.irs.gov/taxtopics/tc762",
+      "https://www.gov.uk/skilled-worker-visa/second-job",
+      "https://asa.org.uk/advice-online/compulsory-costs-and-charges-vat.html"
+    ]
+  },
+  {
+    "id": "marketing-brand.organic-social-media-marketing",
+    "status": "fixed",
+    "reason": "Labels, photo consent, music rights and house rules are right; three advertising-law gaps closed",
+    "changes": [
+      "Gifts and paid posts: your own posts can count as advertising, so be able to prove claims on health, results, savings or the environment",
+      "Giveaway: do not make people buy to enter until the law is checked, because in some countries that is an illegal lottery",
+      "Staff guidelines: staff who praise what you sell must say that they work with you"
+    ],
+    "sources": [
+      "https://www.asa.org.uk/advice-online/remit-own-websites.html",
+      "https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking",
+      "https://www.blg.com/en/insights/2025/05/playing-by-the-rules-key-insights-for-promotional-contests-in-canada"
+    ]
+  },
+  {
+    "id": "marketing-brand.local-seo-business-listings",
+    "status": "fixed",
+    "reason": "Review rules, scam calls and listing rules match Google policy; a task could have produced fake reviews, and hiding a home address ignored the duty to show one",
+    "changes": [
+      "Review link test: three people open the link without posting (was: try your review link)",
+      "Review rules card: some sites ask businesses not to request reviews at all, and health care, therapy and law limit how clients' words are used",
+      "Review request after every job: only on sites that allow it, and only with contact details given for this",
+      "Reviews and customer comments are reused only with the writer's permission",
+      "Home address: many countries still make a business show an address, so ask what must be shown and whether a service address will do"
+    ],
+    "sources": [
+      "https://support.google.com/business/answer/7400114",
+      "https://www.brightlocal.com/learn/review-management/dos-and-donts/review-platform-guidelines/",
+      "https://www.ahpra.gov.au/resources/advertising-hub/resources-for-advertisers/testimonial-tool.aspx",
+      "https://www.gov.uk/online-and-distance-selling-for-businesses",
+      "https://www.businesscompanion.info/node/1368/printable/pdf"
+    ]
+  },
+  {
+    "id": "ecommerce-retail.online-store-build-theme",
+    "status": "fixed",
+    "reason": "Adviser-read policies, tax settings, allergens and accessibility are well handled; gaps on selling abroad, seller identity, card data and marketing consent closed",
+    "changes": [
+      "Products you may sell: the rules of every country you send to count too (the EU wants a responsible business based there), and ask an insurer about cover",
+      "About page: a first name is enough only if the legal seller details are on the contact or legal pages",
+      "Checkout: never ask for card numbers by message, by email or on paper",
+      "Opening day: tell people who agreed to hear from you (was: past customers)",
+      "Shop facts: ask the tax authority whether to register before the first sale"
+    ],
+    "sources": [
+      "https://eur-lex.europa.eu/eli/reg/2023/988/eng",
+      "https://economie.fgov.be/en/themes/quality-and-safety/safety-products-and-services/regulations/obligations-companies",
+      "https://www.gov.uk/online-and-distance-selling-for-businesses",
+      "https://www.pcisecuritystandards.org/wp-content/uploads/2022/05/Small_Merchant_Guide_to_Safe_Payments.pdf",
+      "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/electronic-and-telephone-marketing/electronic-mail-marketing/"
+    ]
+  },
+  {
+    "id": "ecommerce-retail.etsy-shop-management",
+    "status": "fixed",
+    "reason": "Etsy rules on fees, vintage age, AI, minors, holiday mode and review replies checked against Etsy's own pages and right; two gaps closed",
+    "changes": [
+      "Lost parcels: in many countries the seller carries the loss until the parcel arrives, so never tell a buyer it is their problem",
+      "Money record: in many countries platforms report what sellers earn to the tax authority"
+    ],
+    "sources": [
+      "https://www.etsy.com/legal/creativity",
+      "https://www.etsy.com/legal/minors/",
+      "https://help.etsy.com/hc/en-us/articles/115015662947-How-to-Manage-Vacation-Mode-for-Your-Shop",
+      "https://help.etsy.com/hc/en-us/articles/115015808588-What-to-Do-if-You-Receive-a-Negative-Review",
+      "https://www.legislation.gov.uk/ukpga/2015/15/section/29/enacted",
+      "https://www.gov.uk/guidance/selling-goods-or-services-on-a-digital-platform"
+    ]
+  },
+  {
+    "id": "education-teaching.weekly-lesson-planning",
+    "status": "fixed",
+    "reason": "Pupil data, copyright, practical work and AI use are right; support plans were not mentioned and safeguarding had two gaps",
+    "changes": [
+      "Half-page plan: a line for any student with a support plan or disability, because what was agreed has to happen and is often a legal duty",
+      "Student views: if an answer raises a worry about a child's safety, use the safeguarding process the same day",
+      "Supply teacher: ask who to tell the same day if worried about a child"
+    ],
+    "sources": [
+      "https://www.gov.uk/government/publications/keeping-children-safe-in-education--2",
+      "https://sites.ed.gov/idea/regs/b/d/300.323/d"
+    ]
+  },
+  {
+    "id": "people-hr.new-starter-onboarding",
+    "status": "fixed",
+    "reason": "Probation, under-18s, leavers and privacy handled well; right-to-work checks and written terms were missing altogether",
+    "changes": [
+      "Paperwork: main terms in writing on or soon after day one; check the right to work, often before the start, in the same way for everyone; new task for it",
+      "Jobs before day one now include the written contract",
+      "What helps each person: ask what would help, never what condition somebody has",
+      "Home-based starter: say before day one if tools record screens, calls or location"
+    ],
+    "sources": [
+      "https://www.gov.uk/government/publications/right-to-work-checks-employers-guide",
+      "https://www.uscis.gov/i-9-central/completing-form-i-9/completing-section-2-employer-review-and-attestation",
+      "https://www.gov.uk/employment-contracts-and-conditions/written-statement-of-employment-particulars",
+      "https://www.consilium.europa.eu/en/policies/transparent-predictable-work-conditions/",
+      "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/employment/monitoring-workers/data-protection-and-monitoring-workers/",
+      "https://www.eeoc.gov/laws/guidance/questions-and-answers-enforcement-guidance-disability-related-inquiries-and-medical"
+    ]
+  },
+  {
+    "id": "business-operations.standard-operating-procedures",
+    "status": "fixed",
+    "reason": "Safety sign-off, fraud checks and untrained testers are handled well; leaks of personal details needed urgency",
+    "changes": [
+      "Private details: if details may have leaked, ask what to do the same day, because some countries allow only a few days to report it"
+    ],
+    "sources": [
+      "https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breaches-a-guide/"
+    ]
+  },
+  {
+    "id": "customer-success.help-centre-knowledge-base",
+    "status": "fixed",
+    "reason": "Expert approval, consumer rights, electrical and gas limits and telling people about AI are all there; two safety gaps closed",
+    "changes": [
+      "Plain language edit: safety warnings and legal wording stay until the person responsible agrees a change",
+      "Old product versions: safety instructions and recall notices stay up after help ends"
+    ],
+    "sources": [
+      "https://eur-lex.europa.eu/eli/reg/2023/988/eng"
+    ]
+  },
+  {
+    "id": "supply-chain.inventory-management",
+    "status": "fixed",
+    "reason": "Valuation, storage of dangerous goods, theft and hire checks point to the right people; three safety gaps closed",
+    "changes": [
+      "Food: keep the label with food that leaves its packet, for the allergens",
+      "Deliveries: note batch numbers for food, cosmetics, toys, medicines and electrical goods, so recalled items can be found",
+      "Full count: a proper step for high shelves, never a chair or the shelves, and two people for heavy boxes"
+    ],
+    "sources": [
+      "https://www.gov.uk/government/publications/food-traceability-for-businesses/food-traceability-for-businesses",
+      "https://www.hse.gov.uk/work-at-height/ladders/when-how-to-use-ladders-safely.htm",
+      "https://www.food.gov.uk/safety-hygiene/allergen-information-and-labelling-for-consumers"
+    ]
+  },
+  {
+    "id": "communications-pr.press-release-writing",
+    "status": "fixed",
+    "reason": "Quotes, children, consent, defamation and price-sensitive news all point to the right person; embargoes and paid coverage needed a word",
+    "changes": [
+      "Layout: a wait-until time is a request, so never send news early if a leak would do harm",
+      "Paid wire service: money for a story is advertising and often has to be labelled"
+    ],
+    "sources": [
+      "https://www.asa.org.uk/advice-online/remit-advertisement-features.html",
+      "https://www.ftc.gov/business-guidance/resources/native-advertising-guide-businesses"
+    ]
+  },
+  {
+    "id": "design-ux.usability-testing",
+    "status": "fixed",
+    "reason": "Consent, recording, children, distress and data deletion are handled well; four ethics gaps closed",
+    "changes": [
+      "AI test: tell each person at the end which replies were wrong",
+      "Forms test: cash or vouchers can affect benefits, so say what is offered in advance",
+      "Thank-yous go to everyone, even somebody who stops early",
+      "Colleagues swap only recordings they have permission to share"
+    ],
+    "sources": [
+      "https://www.apa.org/ethics/code",
+      "https://www.gov.uk/service-manual/user-research/getting-users-consent-for-research",
+      "https://www.learningforinvolvement.org.uk/wp-content/uploads/2021/12/Payment-guidance-for-members-of-the-public-Dec-2021.pdf"
+    ]
+  },
+  {
+    "id": "legal-compliance.trademark-registration-watching",
+    "status": "fixed",
+    "reason": "Classes, objections, renewals, Madrid, threats and scam bills are right and send people to a professional; one line said a lawyer was not needed",
+    "changes": [
+      "Small budget: removed 'You do not need a lawyer on day one'; waiting has a cost in first-to-file countries, and take advice before filing or if the search shows anything close",
+      "Filing: fees are often kept if the application fails, and the owner's address may become public",
+      "Yearly look: a mark unused for some years can be cancelled in many countries"
+    ],
+    "sources": [
+      "https://www.uspto.gov/trademarks/apply/faqs-personal-information-trademark-records",
+      "https://www.gov.uk/government/publications/trade-marks-revocation/revocation-non-use-proceedings",
+      "https://www.gov.uk/how-to-register-a-trade-mark/after-you-apply",
+      "https://www.uspto.gov/trademarks/protect/recognizing-common-scams",
+      "https://www.uspto.gov/sites/default/files/documents/Basic-Facts-Booklet.pdf"
+    ]
+  },
+  {
+    "id": "partnerships-bd.referral-partner-network",
+    "status": "fixed",
+    "reason": "Client permission, disclosure, professional bans and price-fixing at meetings are covered; four legal gaps closed",
+    "changes": [
+      "Referral rules: being paid to introduce people to loans, insurance, investments, health care or legal services can need a licence or be banned",
+      "Uneven partnerships: swapping reviews removed as a way to balance things",
+      "Thank-yous: a gift to someone in public office, or who helps choose suppliers, can count as bribery",
+      "Online circle: leave prices off the shared page if members could compete"
+    ],
+    "sources": [
+      "https://www.fca.org.uk/news/news-stories/investment-advisers-responsibilities-accepting-business-unauthorised-introducers-lead-generators",
+      "https://www.sra.org.uk/solicitors/guidance/prohibition-of-referral-fees-in-laspo-56-60/",
+      "https://oig.hhs.gov/compliance/provider-compliance-training/files/StarkandAKSChartHandout508.pdf",
+      "https://www.gov.uk/government/publications/bribery-act-2010-guidance",
+      "https://support.google.com/business/answer/7400114"
+    ]
+  },
+  {
+    "id": "science-research.scientific-manuscript-writing",
+    "status": "fixed",
+    "reason": "Authorship, plagiarism, AI use, patient consent and honest claims are right; five research-ethics traps were missing",
+    "changes": [
+      "Final check: one journal at a time, because nearly all forbid sending the same work to two at once",
+      "Choosing journals: check each one with the library or the Think. Check. Submit. list, because some take a fee and give no real review",
+      "Ethics statement: approval can rarely be given after the work is done, so ask before writing further",
+      "Methods paper: speak to the technology transfer office or a patent attorney before sharing something that might be patented",
+      "Figures: keep the originals and never edit a picture so that it shows something else",
+      "Large author lists: no reply is never approval of the final version",
+      "Unpublished drafts: ask co-authors before sharing, and follow the team's rules before pasting text into an AI tool"
+    ],
+    "sources": [
+      "https://icmje.acponline.org/recommendations/browse/publishing-and-editorial-issues/overlapping-publications.html",
+      "https://www.um.edu.mt/media/um/docs/directorates/library/Think.Check.Submit.journalschecklist.pdf",
+      "https://www2.uwe.ac.uk/services/Marketing/research/pdf/rbi/Policy_for_applying_for_retrospective_ethical_approval_June2020_AV.pdf",
+      "https://www.gov.uk/guidance/manual-of-patent-practice-mopp/section-2-novelty",
+      "https://www.nature.com/authors/policies/image.html"
+    ]
+  },
+  {
+    "id": "it-security.security-awareness-training",
+    "status": "fixed",
+    "reason": "No-blame reporting, call-back rule, privacy and visitor safety are right, and the plan sets no trick emails; passkeys, bought-in phishing tests and leak deadlines were missing",
+    "changes": [
+      "Passwords lesson: choose a passkey before a password where offered, and change a password when it may have leaked, not on a set date",
+      "Paid courses: speak to HR before fake scam emails are used, tell people, never name or punish anyone who clicks, no cruel bait",
+      "Safe sharing: details sent to the wrong person go to the data protection lead the same day, because some countries allow only a few days to report",
+      "Visitors: ask everybody the same question, not only people who look out of place",
+      "Owner with no IT person: automatic updates on every device"
+    ],
+    "sources": [
+      "https://www.ncsc.gov.uk/information/passkeys-what-you-need-to-know",
+      "https://pages.nist.gov/800-63-4/sp800-63b/authenticators",
+      "https://www.ncsc.gov.uk/guidance/phishing",
+      "https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breaches-a-guide/",
+      "https://www.ncsc.gov.uk/collection/small-organisations-guide-to-cyber-security/protecting-your-devices"
+    ]
+  }
+]

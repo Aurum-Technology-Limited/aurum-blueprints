@@ -2,7 +2,7 @@
 
 The founder's instruction: "do what's necessary for us to legally not be liable but also publish as much verified, grounded in existing professional data blueprints as possible; fix any issues you find along the way."
 
-Work in the worktree `/Users/marcymoo/Downloads/Code/Aurum_Projects/abl-publish` (branch `publish/wave-2`, based on `origin/main`). Several agents edit this tree at the same time, each on its own set of blueprint files. **Touch only the files assigned to you.** Do not commit, push, switch branches, or edit `launch.json`, `catalog.json`, `scripts/`, `taxonomy/` or other agents' files. Do not run `node scripts/add-notices.mjs` in write mode (another agent owns notices). Never edit an existing "Before you start: …" notice paragraph.
+Work in a checkout (branch `publish/wave-2`, based on `origin/main`). Several agents edit this tree at the same time, each on its own set of blueprint files. **Touch only the files assigned to you.** Do not commit, push, switch branches, or edit `launch.json`, `catalog.json`, `scripts/`, `taxonomy/` or other agents' files. Do not run `node scripts/add-notices.mjs` in write mode (another agent owns notices). Never edit an existing "Before you start: …" notice paragraph.
 
 ## What each blueprint is
 `blueprints/<pillar>/<area>.md` (id `<pillar>.<area>`): YAML front matter plus an area → projects → tasks plan, 70–100 KB each. Read `GENERATION.md` and `scripts/validate.mjs` first to learn the format and what the validator enforces (for example, pillar and area descriptions must equal `taxonomy/` word for word). After editing a file, run `node scripts/validate.mjs` (it validates the whole library; it must print OK) and fix anything you broke.

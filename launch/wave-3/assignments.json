@@ -1,0 +1,101 @@
+{
+ "A": [
+  "arts-music/piano-learning-practice",
+  "arts-music/guitar-learning-practice",
+  "arts-music/singing-voice-training",
+  "languages-culture/spanish-language-learning",
+  "languages-culture/french-language-learning"
+ ],
+ "B": [
+  "personal-growth/yearly-goal-setting",
+  "personal-growth/habit-building-system",
+  "personal-growth/overcoming-procrastination",
+  "personal-growth/public-speaking-courage",
+  "lifelong-learning/yearly-reading-challenge"
+ ],
+ "C": [
+  "home-household/whole-home-decluttering",
+  "home-household/moving-house-logistics",
+  "home-household/diy-home-repairs",
+  "home-household/household-cleaning-schedule",
+  "environment-sustainability/zero-waste-household"
+ ],
+ "D": [
+  "travel-adventure/family-holiday-planning",
+  "travel-adventure/solo-travel",
+  "travel-adventure/long-haul-trip-planning",
+  "nature-outdoors/day-hiking",
+  "nature-outdoors/family-camping-trips"
+ ],
+ "E": [
+  "pets-animals/puppy-first-year",
+  "pets-animals/kitten-first-year",
+  "pets-animals/freshwater-aquarium",
+  "nature-outdoors/grow-your-own-vegetables",
+  "nature-outdoors/angling-recreational-fishing"
+ ],
+ "F": [
+  "writing-storytelling/first-novel-draft",
+  "writing-storytelling/daily-journal-writing",
+  "writing-storytelling/memoir-writing",
+  "arts-music/observational-drawing-practice",
+  "arts-music/photography-skill-building"
+ ],
+ "G": [
+  "faith-meaning/daily-prayer-practice",
+  "faith-meaning/scripture-reading-plan",
+  "faith-meaning/quran-recitation-memorisation",
+  "faith-meaning/core-values-clarification",
+  "community-volunteering/weekly-volunteering-commitment"
+ ],
+ "H": [
+  "hobbies-play/board-game-nights",
+  "hobbies-play/chess-rating-improvement",
+  "hobbies-play/knitting-and-crochet-projects",
+  "hobbies-play/video-game-backlog",
+  "arts-music/dance-classes-technique"
+ ],
+ "I": [
+  "caregiving/ageing-parent-care-coordination",
+  "caregiving/dementia-caregiving",
+  "later-life/first-year-of-retirement",
+  "later-life/genealogy-research",
+  "digital-life/family-photo-library-organisation"
+ ],
+ "J": [
+  "life-admin/will-writing",
+  "life-admin/emergency-document-binder",
+  "life-admin/leaving-home-admin-setup",
+  "civic-life/citizenship-naturalisation-process",
+  "languages-culture/settling-in-after-moving-abroad"
+ ],
+ "K": [
+  "lifelong-learning/university-application-process",
+  "lifelong-learning/university-study-skills",
+  "digital-life/screen-time-reduction",
+  "craft-mastery/garment-sewing-tailoring",
+  "craft-mastery/hand-tool-woodworking"
+ ],
+ "L": [
+  "freelance-agency/freelance-day-rate-setting",
+  "marketing-brand/organic-social-media-marketing",
+  "marketing-brand/local-seo-business-listings",
+  "ecommerce-retail/online-store-build-theme",
+  "ecommerce-retail/etsy-shop-management"
+ ],
+ "M": [
+  "education-teaching/weekly-lesson-planning",
+  "people-hr/new-starter-onboarding",
+  "business-operations/standard-operating-procedures",
+  "customer-success/help-centre-knowledge-base",
+  "supply-chain/inventory-management"
+ ],
+ "N": [
+  "communications-pr/press-release-writing",
+  "design-ux/usability-testing",
+  "legal-compliance/trademark-registration-watching",
+  "partnerships-bd/referral-partner-network",
+  "science-research/scientific-manuscript-writing",
+  "it-security/security-awareness-training"
+ ]
+}

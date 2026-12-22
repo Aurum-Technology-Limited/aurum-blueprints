@@ -56,6 +56,12 @@ export const NOTICES = {
     "Before you start: this plan is general information to help you organise your own affairs. It is not legal advice, and following it does not make anyone your lawyer. Rules differ between countries and change often, so check decisions that matter, and anything you sign, with a qualified lawyer or the official authority in the country concerned.",
   safety:
     "Before you start: this plan is general information, not a safety manual or a substitute for proper training. Follow the law where you live and work, the manufacturer's and label instructions for machinery, chemicals, animal medicines and equipment, and any site safety rules. Use trained, licensed or certified people for regulated work such as electrical, gas, structural, pesticide or veterinary work, and stop if something seems unsafe.",
+  outdoors:
+    "Before you start: this plan is general information, not training and not a guide to a place you do not know. Check the weather, the conditions and the local rules each time, tell somebody where you are going and when you will be back, and go with a qualified guide or instructor for anything beyond your experience. Check with a doctor first if you have a health condition. In an emergency, call the local emergency number.",
+  travel:
+    "Before you start: this plan is general information to help you organise a trip. Entry rules, visas, health advice and safety advice differ between countries and change often, so check your own government's official advice for the place you are going to, and ask a doctor, nurse or travel clinic about vaccinations and medicines. If you are in danger, call the local emergency number.",
+  pets:
+    "Before you start: this plan is general information to help you look after an animal. It is not veterinary advice, and it does not replace a vet who has seen yours. Agree vaccinations, medicines, diet and neutering with them, and follow the animal welfare and ownership rules where you live. Call a vet at once if your animal seems ill or hurt.",
   professional:
     "Before you start: this plan is general information to help you organise your own work. It does not replace your professional judgement, the rules of your regulator or professional body, your firm's policies, or advice from a qualified lawyer, accountant or other adviser. Where a law, code or standard applies, use the current official version for your country, and get qualified sign-off on regulated or safety-critical work.",
 };
@@ -112,11 +118,38 @@ const BY_PILLAR = {
   "practice-ownership": "professional",
   "engineering-practice": "professional",
   agriculture: "safety",
+  // Wave 3 (2026-12-22): everyday interests.
+  caregiving: "medical",
+  "life-admin": "legal",
+  "civic-life": "legal",
+  "nature-outdoors": "outdoors",
+  "travel-adventure": "travel",
+  "pets-animals": "pets",
+  "craft-mastery": "safety",
 };
 
 // Areas whose subject differs from their pillar's default. `null` means no
 // notice (a pillar default that does not fit the area).
 const BY_AREA = {
+  // Everyday interests (wave 3, 2026-12-22)
+  "home-household.diy-home-repairs": "safety",
+  "home-household.household-cleaning-schedule": "safety",
+  "home-household.moving-house-logistics": "legal",
+  "nature-outdoors.grow-your-own-vegetables": "safety",
+  "craft-mastery.garment-sewing-tailoring": null,
+  "arts-music.dance-classes-technique": "fitness",
+  "later-life.first-year-of-retirement": "financial",
+  "languages-culture.settling-in-after-moving-abroad": "legal",
+  "freelance-agency.freelance-day-rate-setting": "financial",
+  "ecommerce-retail.online-store-build-theme": "legal",
+  "ecommerce-retail.etsy-shop-management": "legal",
+  "people-hr.new-starter-onboarding": "legal",
+  "legal-compliance.trademark-registration-watching": "legal",
+  "partnerships-bd.referral-partner-network": "legal",
+  "education-teaching.weekly-lesson-planning": "professional",
+  "science-research.scientific-manuscript-writing": "professional",
+  "it-security.security-awareness-training": "professional",
+
   // Family and parenting
   "family-parenting.pregnancy-antenatal-planning": "medical",
   "family-parenting.birth-plan-hospital-bag": "medical",
@@ -286,6 +319,9 @@ export function noticeKind(id, tags = []) {
   if (kind && tags.includes("team-plan") && TEAM_NOTICES[kind]) return `team-${kind}`;
   return kind;
 }
+
+// Kinds with one wording so far (outdoors, travel, pets).
+for (const k of Object.keys(NOTICES)) LEGACY[k] ??= [];
 
 // A team plan that carries the personal wording (current or earlier) is
 // upgraded to the team wording in place.

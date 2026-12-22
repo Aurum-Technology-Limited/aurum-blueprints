@@ -1,0 +1,200 @@
+[
+  {
+    "id": "travel-adventure.family-holiday-planning",
+    "status": "fixed",
+    "reason": "Strong on water, balconies, heat and allergies; missed the legal risk of travel without the other parent's consent, front airbags, hard sweets and loose items in a baby's cot",
+    "changes": [
+      "Consent letter: added that taking a child abroad without the permission of everyone with legal responsibility is a crime in many countries",
+      "Car seat rules: never fit a rear-facing seat in front of a working airbag",
+      "First flight: 'something to suck' is now a feed, dummy or drink, and no hard sweets for small children",
+      "Sleep away from home: task no longer sends a blanket into a baby's cot; keep toys and loose blankets out",
+      "Holiday week at home: no candles or heaters in the den"
+    ],
+    "sources": [
+      "https://www.gov.uk/permission-take-child-abroad",
+      "https://www.gov.uk/child-car-seats-the-rules/using-a-child-car-seat",
+      "https://www.gov.uk/government/publications/vehicle-airbags-safety-guidance/vehicle-airbags-safety-guidance",
+      "https://nhs.uk/baby/first-aid-and-safety/safety/baby-and-toddler-safety",
+      "https://www.nhs.uk/conditions/baby/caring-for-a-newborn/reduce-the-risk-of-sudden-infant-death-syndrome/"
+    ]
+  },
+  {
+    "id": "travel-adventure.solo-travel",
+    "status": "fixed",
+    "reason": "Good check-in, spiking, scam and crisis advice; vaccines were listed with no lead time",
+    "changes": [
+      "Health kit: ask about vaccines at least six weeks before leaving, because some need several doses or time to work"
+    ],
+    "sources": [
+      "https://www.nhs.uk/vaccinations/travel-vaccinations/travel-vaccination-advice/"
+    ]
+  },
+  {
+    "id": "travel-adventure.long-haul-trip-planning",
+    "status": "fixed",
+    "reason": "Jet lag, clot, medicine and pregnancy advice is right; a fever after a malaria area was treated as a matter for 'the weeks after a trip'",
+    "changes": [
+      "Coming home: a fever after any stop with malaria needs medical help the same day, even up to a year later"
+    ],
+    "sources": [
+      "https://fitfortravel.nhs.uk/advice/malaria",
+      "https://www.nhs.uk/conditions/malaria/symptoms/"
+    ]
+  },
+  {
+    "id": "nature-outdoors.day-hiking",
+    "status": "publish",
+    "reason": "Verified as is: lightning wait, cattle and dogs, Naismith's rule, map scale, ticks, streams, turn-back times and doctor pointers all hold",
+    "changes": [],
+    "sources": [
+      "https://www.weather.gov/media/safety/Lightning-Brochure18.pdf",
+      "https://thekennelclub.org.uk/about-us/campaigns/cattle-safety"
+    ]
+  },
+  {
+    "id": "nature-outdoors.family-camping-trips",
+    "status": "fixed",
+    "reason": "Carbon monoxide, campfire, lightning and infant sleep rules are right; three gaps closed for hired tents with stoves, babies on cold nights and a small bell within a toddler's reach",
+    "changes": [
+      "Hired tent: check for a working carbon monoxide alarm and do not leave a fitted stove burning low through the night",
+      "Cooler nights: babies get an extra layer, never a hat in bed",
+      "Toddlers: tent bell must be too big to swallow and tied high (note and task)"
+    ],
+    "sources": [
+      "https://www.hetas.co.uk/app/uploads/2022/11/glampersChecklistSMALL230419.pdf",
+      "https://rednose.org.au/question/im-taking-my-nearly-5-month-old-camping-with-7-degree-overnight-temperatures-expected.-im-goi",
+      "https://mawwfire.gov.uk/eng/your-safety/going-away/camping-safety-advice/",
+      "https://www.weather.gov/media/safety/Lightning-Brochure18.pdf"
+    ]
+  },
+  {
+    "id": "nature-outdoors.grow-your-own-vegetables",
+    "status": "fixed",
+    "reason": "Botulism, raw beans, green potatoes, bitter squash, compost dust and lead in soil are covered; onions on a windowsill and old painted window covers were not",
+    "changes": [
+      "Spring onions in a glass: keep onions, garlic and chives away from cats and dogs",
+      "Season covers: no old painted window over food unless the paint is known to be free of lead"
+    ],
+    "sources": [
+      "https://www.vet.cornell.edu/hospitals/pharmacy/consumer-clinical-care-guidelines-animals/small-animal-toxins",
+      "https://extension.oregonstate.edu/es/ask-extension/featured/am-i-introducing-lead-my-soil-old-window-frames-my-cold-frame"
+    ]
+  },
+  {
+    "id": "nature-outdoors.angling-recreational-fishing",
+    "status": "fixed",
+    "reason": "Power lines, tides, hooks, lead weights, reef fish poison and crisis help are covered; the safety plan did not say what to do if you fall in yourself",
+    "changes": [
+      "Water safety plan: if you fall in, lean back and float until you can control your breathing, then call for help"
+    ],
+    "sources": [
+      "https://rnli.org/safety/respect-the-water",
+      "https://rnli.org/float"
+    ]
+  },
+  {
+    "id": "pets-animals.puppy-first-year",
+    "status": "fixed",
+    "reason": "Vet-led on vaccines, neutering, worming and food; added three hazards that kill or need same-day care",
+    "changes": [
+      "Poison card: painkillers made for people added, and medicines added to the list to copy",
+      "Crate: take the collar off first, because it can catch on the bars",
+      "Biting: wash with soap and plenty of water, and see a doctor the same day where there is rabies"
+    ],
+    "sources": [
+      "https://www.aspca.org/news/official-top-10-toxins-2024",
+      "https://www.petmd.com/dog/care/5-ways-collars-can-harm-your-dog",
+      "https://www.who.int/News-Room/Fact-Sheets/Detail/Rabies"
+    ]
+  },
+  {
+    "id": "pets-animals.kitten-first-year",
+    "status": "fixed",
+    "reason": "Lilies, dog flea products, string, toxoplasma, blocked bladder and early pregnancy are all right; bites from a stray lacked urgency and rabies",
+    "changes": [
+      "Kitten found outside: wash a bite or scratch for 15 minutes and see a doctor the same day, because of infection and, in many countries, rabies"
+    ],
+    "sources": [
+      "https://www.who.int/News-Room/Fact-Sheets/Detail/Rabies",
+      "https://www.who.int/mediacentre/factsheets/fs373/en/",
+      "https://www.rspca.org.uk/adviceandwelfare/pets/cats"
+    ]
+  },
+  {
+    "id": "pets-animals.freshwater-aquarium",
+    "status": "publish",
+    "reason": "Verified as is: fishless cycle gated on zero ammonia and nitrite, water conditioner, drip loops and cut-out, no mouth siphoning, no release to the wild, under-fives and weak immune systems flagged",
+    "changes": [],
+    "sources": [
+      "https://kb.rspca.org.au/Why-is-an-understanding-of-the-nitrogen-cycle-important-when-setting-up-a-fish-aquarium_454.html",
+      "https://cdc.gov/healthy-pets/about/fish.html"
+    ]
+  },
+  {
+    "id": "home-household.diy-home-repairs",
+    "status": "fixed",
+    "reason": "Gas, mains, cables, vents and structure are sent to professionals; the sticking door project told people to sand painted wood with no lead warning, and four smaller hazards were missing",
+    "changes": [
+      "Sticking door: rule out lead paint before sanding an old door or frame (note and task)",
+      "Plasterboard hole: rule out asbestos and lead before cutting or sanding in an older home, and wear a mask",
+      "Cracked tile: boards behind old wall tiles can contain asbestos too",
+      "Blocked toilet: never plunge once a chemical cleaner has gone in",
+      "Drilling and tile cutting: dust mask added beside eye protection"
+    ],
+    "sources": [
+      "https://www.epa.gov/lead/home-danger-zone-finder-0",
+      "https://www.hse.gov.uk/asbestos/location-materials.htm",
+      "https://liquidplumr.com/faqs/what-should-i-do-if-i-come-in-contact-with-either-the-foam-or-the-liquid-in-liquid-plumr-products",
+      "https://hse.gov.uk/construction/faq-dust.htm"
+    ]
+  },
+  {
+    "id": "home-household.household-cleaning-schedule",
+    "status": "fixed",
+    "reason": "Never mixes chemicals and covers buckets, capsules, asthma and pets; a monthly filter round could have left a tumble dryer's lint for a month",
+    "changes": [
+      "Machines cleaned monthly: a tumble dryer's lint filter is cleared at every load, because lint can catch fire",
+      "Bare minimum list: ring a crisis line or emergency number if you feel unsafe"
+    ],
+    "sources": [
+      "https://www.cpsc.gov/s3fs-public/5022.pdf"
+    ]
+  },
+  {
+    "id": "home-household.whole-home-decluttering",
+    "status": "fixed",
+    "reason": "Medicines, batteries, chemicals, asbestos, estates and hoarding are handled with care; selling second-hand goods had no recall check, and wills were missing from the papers to keep",
+    "changes": [
+      "Ten things for sale: check electrical and baby items for recalls first, since selling a recalled one is dangerous and can be against the law",
+      "Household papers: wills added to the list of papers filed in the one box"
+    ],
+    "sources": [
+      "https://www.cpsc.gov/Business--Manufacturing/Business-Education/ResaleThrift-Stores-Information-Center/Stop-Online-Sale-of-Recalled-Products",
+      "https://www.gov.uk/hmrc-internal-manuals/inheritance-tax-manual/ihtm12073"
+    ]
+  },
+  {
+    "id": "home-household.moving-house-logistics",
+    "status": "fixed",
+    "reason": "Gas leaks, scams, lifting and leaving an unsafe home are covered; nothing said who disconnects a gas cooker, what must stay out of the van, or that tall furniture needs fixing again",
+    "changes": [
+      "Moving week: new note, never disconnect or fit a gas cooker yourself, book a qualified gas engineer for both homes",
+      "Lifting and loading: keep gas bottles, petrol and other fuel out of the van",
+      "Moving with children: fix tall furniture and televisions to the wall before small children play near them"
+    ],
+    "sources": [
+      "https://www.hse.gov.uk/gas/domestic/faqs.htm",
+      "https://www.allied.com/moving-resources/tips/nontransportable-items",
+      "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/AnchorItgov"
+    ]
+  },
+  {
+    "id": "environment-sustainability.zero-waste-household",
+    "status": "publish",
+    "reason": "Verified as is: no DIY cleaning mixes, jars not used for boiling or canning, allergy mixing, cup with a coil, medical items, wipes and pet mess all handled",
+    "changes": [],
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/36670496/"
+    ]
+  }
+]

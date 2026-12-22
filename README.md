@@ -103,10 +103,10 @@ When you publish a blueprint by adding its id to `launch.json`, add its skills h
 
 ## Professional-advice notices
 
-Blueprints about health, fitness, wellbeing, money, law, hands-on physical work or
-a regulated profession carry a notice that they are general information, not
-professional advice (kinds: medical, fitness, mental, financial, legal, safety,
-professional). Team plans (tag `team-plan`) get team wordings of the financial,
+Blueprints about health, fitness, wellbeing, money, law, hands-on physical work,
+the outdoors, travel, looking after an animal or a regulated profession carry a
+notice that they are general information, not professional advice (kinds: medical,
+fitness, mental, financial, legal, safety, outdoors, travel, pets, professional). Team plans (tag `team-plan`) get team wordings of the financial,
 legal and professional notices. It is
 added to the end of the first project's description (so it is installed into the
 user's files beside the plan) by `node scripts/add-notices.mjs`, which decides the
