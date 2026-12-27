@@ -2,6 +2,7 @@
 id: balanced-life
 name: Balanced Life
 category: starter
+version: 1.0.1
 starter_structure:
   pillars:
     - name: Health & Vitality
@@ -48,7 +49,7 @@ starter_structure:
           projects:
             - name: Read 12 books this year
         - name: Creativity
-    - name: Money
+    - name: Finance
       emoji: "💰"
       description: Spending, saving, and peace of mind.
       areas:

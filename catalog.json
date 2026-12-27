@@ -3,7 +3,7 @@
     {
       "id": "balanced-life",
       "name": "Balanced Life",
-      "description": "A well-rounded starting structure across health, career, relationships, mind, and money. A solid default when you're not sure where to begin.",
+      "description": "A well-rounded starting structure across health, career, relationships, mind, and finances. A solid default when you're not sure where to begin.",
       "category": "starter",
       "tags": [
         "general",
@@ -16,7 +16,7 @@
         "Money Management",
         "Connection"
       ],
-      "version": "1.0.0",
+      "version": "1.0.1",
       "path": "blueprints/balanced-life.md",
       "author": "Aurum Technology",
       "starterSummary": {
@@ -25,7 +25,7 @@
           "Career & Growth",
           "Relationships",
           "Mind & Craft",
-          "Money"
+          "Finance"
         ],
         "totalAreas": 11,
         "totalProjects": 7
@@ -64,7 +64,7 @@
     {
       "id": "student",
       "name": "Student",
-      "description": "For students balancing coursework with health, career prep, money, and a life. A simple structure to stay on top of it all.",
+      "description": "For students balancing coursework with health, career prep, finances, and a life. A simple structure to stay on top of it all.",
       "category": "starter",
       "tags": [
         "student",
@@ -77,7 +77,7 @@
         "Discipline",
         "Organisation"
       ],
-      "version": "1.0.0",
+      "version": "1.0.1",
       "path": "blueprints/student.md",
       "author": "Aurum Technology",
       "starterSummary": {
@@ -85,7 +85,7 @@
           "Academics",
           "Health",
           "Career Prep",
-          "Money",
+          "Finance",
           "Social & Self"
         ],
         "totalAreas": 9,
