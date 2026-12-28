@@ -2,6 +2,7 @@
 id: student
 name: Student
 category: starter
+version: 1.0.1
 starter_structure:
   pillars:
     - name: Academics
@@ -36,7 +37,7 @@ starter_structure:
             - name: Land an internship
               tasks:
                 - "Draft a one-page resume"
-    - name: Money
+    - name: Finance
       emoji: "💰"
       description: Living on a student budget.
       areas:
@@ -55,6 +56,6 @@ starter_structure:
 
 # Student
 
-For students juggling coursework with health, career prep, money, and a life.
+For students juggling coursework with health, career prep, finances, and a life.
 A simple structure to stay on top of it all — add your actual courses and
 deadlines once it's installed.
